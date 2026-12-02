@@ -35,6 +35,10 @@
       --secondary-50: #39506C;
       --secondary-70: #052B57;
 
+      --accent-10: #FCE9E9;
+      --accent-50: #E84B4B;
+      --accent-60: #C72B2B;
+
       --info: #0B78CB;
       --info-bg: #EBF5FD;
       --success: #1F7A47;
@@ -88,6 +92,7 @@
       --success-bg: #152E21;
       --warning-bg: #332411;
       --danger-bg: #381818;
+      --accent-10: #381818;
     }
 
     * {
@@ -434,6 +439,11 @@
       background-color: var(--primary-10);
       color: var(--primary-70);
     }
+    .badge-accent {
+      background-color: var(--accent-10);
+      color: var(--accent-60);
+      border: 1px solid rgba(199, 43, 43, 0.25);
+    }
 
     /* Compact Overview Grid (Schedule + System Updates) */
     .overview-grid {
@@ -504,6 +514,63 @@
       color: var(--fg-2);
     }
     .sys-list li strong {
+      color: var(--fg-1);
+    }
+
+    /* Step Indicator Grid (6-step procedure) */
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .step-card {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--primary-50);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .step-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--fg-1);
+      line-height: 1.3;
+    }
+    .step-desc {
+      font-size: 12.5px;
+      color: var(--fg-2);
+      line-height: 1.4;
+    }
+
+    /* Alert Banner (KRDS) */
+    .alert-banner {
+      background-color: var(--info-bg);
+      border: 1px solid rgba(11, 120, 203, 0.3);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--fg-2);
+      margin-bottom: 16px;
+    }
+    .alert-banner strong {
       color: var(--fg-1);
     }
 
@@ -666,6 +733,127 @@
       margin-bottom: 2px;
     }
 
+    /* Case Grid (4 Wish-Station Application Cases) */
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .case-item {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: var(--fg-2);
+    }
+    .case-title {
+      font-weight: 700;
+      color: var(--fg-1);
+      margin-bottom: 3px;
+      font-size: 14px;
+    }
+
+    /* Keyboard shortcut tag */
+    kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--fg-1);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xs);
+    }
+
+    /* Score Calculator & Mini Table */
+    .calc-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .calc-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.1fr;
+      gap: 10px;
+      align-items: end;
+    }
+    .calc-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--fg-2);
+      margin-bottom: 4px;
+    }
+    .calc-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 10px;
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-canvas);
+      color: var(--fg-1);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .calc-result {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      background-color: var(--primary-10);
+      border: 1px solid var(--primary-30);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--primary-70);
+      font-weight: 700;
+    }
+    .calc-result span.score-num {
+      font-size: 16px;
+      color: var(--primary-60);
+      font-variant-numeric: tabular-nums;
+    }
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: center;
+      border: 1px solid var(--border-default);
+    }
+    .mini-table th, .mini-table td {
+      padding: 6px 8px;
+      border: 1px solid var(--gray-20);
+    }
+    body.high-contrast .mini-table th, body.high-contrast .mini-table td {
+      border-color: var(--border-default);
+    }
+    .mini-table th {
+      background-color: var(--bg-subtle);
+      color: var(--fg-1);
+      font-weight: 700;
+    }
+    .mini-table td {
+      color: var(--fg-2);
+      font-variant-numeric: tabular-nums;
+    }
+    .mini-table td.highlight-cell {
+      background-color: var(--primary-10);
+      color: var(--primary-60);
+      font-weight: 700;
+    }
+    @media (max-width: 640px) {
+      .calc-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* Lifecycle Model Grid */
     .model-grid {
       display: grid;
@@ -810,7 +998,10 @@
       .kpi-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .overview-grid, .cards-grid, .model-grid {
+      .step-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .overview-grid, .cards-grid, .model-grid, .case-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -819,7 +1010,7 @@
       .hero-title {
         font-size: 21px;
       }
-      .kpi-grid {
+      .kpi-grid, .step-grid {
         grid-template-columns: 1fr;
       }
       .search-box {
@@ -883,12 +1074,12 @@
           </div>
           <div>
             <h1 class="hero-title">충남소방본부 인사제도 개편 공청회 요약보고서</h1>
-            <div class="hero-meta">계룡소방서 현장대응단 · 사전 설문 1,770명 및 1·2차 공청회 조율안 반영 (기존 보직자 소급 미적용)</div>
+            <div class="hero-meta">계룡소방서 현장대응단 · 공청회 1·2차 조율안 및 '27년 1월 정기인사 시스템 입력 안내 반영</div>
           </div>
         </div>
         <div class="hero-badges">
-          <span class="badge badge-solid-primary">정기인사: 2027. 1. 1. 시행</span>
-          <span class="badge badge-outlined-primary">구급 보직관리: 2027 시범 → 2028 정식</span>
+          <span class="badge badge-solid-primary">시스템 시범운영: 12. 1.(화) ~ 12. 6.(일) 12:00</span>
+          <span class="badge badge-outlined-primary">정기인사: 2027. 1. 1. 시행</span>
         </div>
       </div>
 
@@ -904,9 +1095,9 @@
           <div class="kpi-sub">1년 보완 후 2028년 정식 시행</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">구급 유자격 인력 현황</div>
-          <div class="kpi-value">1,023명 (26%)</div>
-          <div class="kpi-sub">정원 4,288명 대비 · 평균 36.4세</div>
+          <div class="kpi-label">시스템 시범입력 (소방위 이하)</div>
+          <div class="kpi-value">12. 1. ~ 12. 6. 12:00</div>
+          <div class="kpi-sub">오류 보완 후 12. 7.(월)부터 정식 신청</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">구급 vs 진압 업무하중</div>
@@ -923,7 +1114,7 @@
       <nav class="tabs-list" aria-label="안건 분류 탭">
         <button type="button" class="tab-btn active" data-tab="all">
           <span>전체 보기</span>
-          <span class="tab-count">13</span>
+          <span class="tab-count">17</span>
         </button>
         <button type="button" class="tab-btn" data-tab="overview">
           <span>추진 일정·전산 개편</span>
@@ -936,6 +1127,10 @@
           <span>Ⅱ. 구급대원 보직관리</span>
           <span class="tab-count">4</span>
         </button>
+        <button type="button" class="tab-btn" data-tab="sysguide">
+          <span>Ⅲ. 시스템 입력 안내</span>
+          <span class="tab-count">4</span>
+        </button>
       </nav>
 
       <div class="search-box">
@@ -943,7 +1138,7 @@
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input type="search" id="keyword-search" class="search-input" placeholder="키워드 검색 (소방경, 다자녀, 근속, 5년)" aria-label="안건 키워드 검색" />
+        <input type="search" id="keyword-search" class="search-input" placeholder="키워드 검색 (잔류희망, 소방경, 다자녀, 5년)" aria-label="안건 키워드 검색" />
         <button type="button" id="clear-search" class="search-clear" aria-label="검색어 지우기">×</button>
       </div>
     </div>
@@ -1000,12 +1195,12 @@
               <line x1="12" y1="16" x2="12" y2="12"></line>
               <line x1="12" y1="8" x2="12.01" y2="8"></line>
             </svg>
-            <span>인사배치 시스템 개편 (2차 안내)</span>
+            <span>인사배치 시스템 주요 개편사항</span>
           </div>
           <ul class="sys-list">
-            <li><strong>실거주 주소 기재란 신설:</strong> 행정포털 주소 대신 실제 거주지 기준으로 배치</li>
-            <li><strong>누적 전보점수 실시간 조회:</strong> 월별 누적 점수와 관서별 커트라인 비교 가능</li>
-            <li><strong>소방가족 필수 입력:</strong> 동일관서 오배치 방지를 위해 배우자·직계·형제 등록</li>
+            <li><strong>실거주 주소 기재란 개설:</strong> 참고사항란 하단에 실거주지(00도 00시·군) 수기 입력</li>
+            <li><strong>예상점수 확인 탭 개설:</strong> 전보신청 탭 좌측 배치 (매일 00:05 기준 자동 계산)</li>
+            <li><strong>소방가족 필수 입력:</strong> 가족사항 탭에서 생년월일 및 충남소속 소방가족 등록</li>
           </ul>
         </div>
       </div>
@@ -1388,6 +1583,194 @@
       </div>
     </section>
 
+    <!-- Section 4: Agenda III - 2027.1 HR System Input Guide -->
+    <section class="section-block" data-section="sysguide" aria-labelledby="sec-sysguide">
+      <div class="section-header">
+        <h2 id="sec-sysguide" class="section-title">4. [안건 Ⅲ] '27년 1월 정기인사 인사관리시스템 입력 안내</h2>
+        <span class="badge badge-accent">시범운영: '26. 12. 1.(화) ~ 12. 6.(일) 12:00 (소방위 이하)</span>
+      </div>
+
+      <div class="alert-banner" role="note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--info)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        <div>
+          <strong>시범운영 및 향후 일정:</strong> <strong>12. 1.(화) ~ 12. 6.(일) 12:00</strong>까지 소방위 이하 전 직원(소방경 신청 불가) 대상으로 시범운영을 실시하며, 오류사항 보완 후 <strong>12. 7.(월)부터 정식 신청기간</strong>을 운영합니다. (문의: 소방인사팀 5510·5552·5562 / 오류 취합 온메일 매일 16:00 제출)
+        </div>
+      </div>
+
+      <!-- 6-Step Input Procedure -->
+      <div class="step-grid" aria-label="인사관리시스템 6단계 입력 절차">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <div class="step-title">개인 e-사람 확인</div>
+          <div class="step-desc">본인 생년월일 및 가족사항 오기 여부 확인·수정</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <div class="step-title">가족사항 탭 입력</div>
+          <div class="step-desc">가족 생년월일 및 충남소속 소방가족 여부 등록</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <div class="step-title">임용일 탭 확인</div>
+          <div class="step-desc">본인 임용정보 및 휴직 전·후 기간 합산 확인</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">4</span>
+          <div class="step-title">전보신청 탭 제출</div>
+          <div class="step-desc">희망관서(최대 3개) 및 잔류희망 여부 선택</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">5</span>
+          <div class="step-title">참고사항·주소 입력</div>
+          <div class="step-desc">추가 희망관서, 개인사정 및 실거주 주소 수기 입력</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">6</span>
+          <div class="step-title">예상점수 탭 확인</div>
+          <div class="step-desc">매일 00:05 자동 계산되는 본인 전보점수 확인</div>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <!-- 입력안내 01 -->
+        <article class="agenda-card" data-category="sysguide" data-tags="all">
+          <div>
+            <div class="card-badges">
+              <span class="badge badge-solid-primary">입력 안내 01</span>
+              <span class="badge badge-outlined-tertiary">주요 확인·개선사항</span>
+            </div>
+            <h3 class="card-title">전보신청 핵심 점검 및 시스템 개선 기능</h3>
+          </div>
+          <ul class="detail-list">
+            <li><strong>현 관서 잔류희망 탭:</strong> 전보신청 탭 하단에서 <strong>"예" 선택 시 인사 대상자 제외</strong> (승진·문책·장기근무자 등은 예외). 현재 제1희망관서 근무 중인 경우 "아니오" 선택 시에도 대상자에서 제외됨</li>
+            <li><strong>휴직 기간 자동 산입:</strong> 휴직 전·후 근무기간이 정상 합산 반영되는지 임용일 탭에서 확인</li>
+            <li><strong>참고사항란 및 실거주 주소:</strong> 시스템 자동 배치는 3희망지 내에서 이루어지며, 정원 초과 시 참고사항란(추가 희망관서·개인사정) 및 하단 <strong>실거주 주소(00도 00시·군)</strong>를 인사 참고자료로 활용</li>
+            <li><strong>예상점수 확인 탭:</strong> 전보신청 탭 좌측에 개설되며 매일 00:05 기준 자동 산출 (관서별 전보가능 점수는 12월 말 사전예고 시 공개 예정)</li>
+          </ul>
+          <div class="coord-box">
+            <div class="coord-label">휴직 복직자 신청 불가 시 대처 방법</div>
+            일부 PC에서 업데이트 이전 캐시 정보를 불러와 신청이 안 될 경우, 인사관리시스템 로그인 후 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>을 눌러 화면을 강제 초기화하시기 바랍니다.
+          </div>
+        </article>
+
+        <!-- 입력안내 02 -->
+        <article class="agenda-card" data-category="sysguide" data-tags="all">
+          <div>
+            <div class="card-badges">
+              <span class="badge badge-solid-primary">입력 안내 02</span>
+              <span class="badge badge-outlined-tertiary">유형별 신청 방법</span>
+            </div>
+            <h3 class="card-title">희망 유형별 잔류희망·희망관서 입력 기준</h3>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-item">
+              <div class="case-title">① 현 관서 잔류만 희망</div>
+              <div>잔류희망 <strong>"예"</strong> 선택 후 2·3 희망지 미입력</div>
+            </div>
+            <div class="case-item">
+              <div class="case-title">② 1희망지 불가 시 현 관서 잔류</div>
+              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1희망지만 입력 (2·3 미입력)</div>
+            </div>
+            <div class="case-item">
+              <div class="case-title">③ 2희망지까지 전보 희망</div>
+              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1·2 희망지만 입력</div>
+            </div>
+            <div class="case-item">
+              <div class="case-title">④ 3희망지까지 전보 희망</div>
+              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1·2·3 희망지 모두 입력</div>
+            </div>
+          </div>
+
+          <div class="coord-box">
+            <div class="coord-label">필수 유의사항 (전보점수 초기화 및 잔류 원칙)</div>
+            제1희망관서뿐만 아니라 <strong>제2·제3희망관서로 전보 발령되는 경우에도 전보점수가 0점으로 초기화</strong>됩니다. 또한 희망 전보 대상자가 3희망지까지 모두 전보가 불가할 경우에는 <strong>현 관서 잔류를 원칙</strong>으로 합니다.
+          </div>
+        </article>
+
+        <!-- 입력안내 03 -->
+        <article class="agenda-card" data-category="sysguide" data-tags="all">
+          <div>
+            <div class="card-badges">
+              <span class="badge badge-solid-primary">입력 안내 03</span>
+              <span class="badge badge-outlined-tertiary">접속 경로 · 메뉴 조작법</span>
+            </div>
+            <h3 class="card-title">시스템 접속 경로 및 메뉴별 세부 조작 방법</h3>
+          </div>
+          <ul class="detail-list">
+            <li><strong>접속 경로:</strong> 소방행정업무지원 시스템 로그인 → 우측 <strong>「소방관련사이트」</strong> 메뉴 → <strong>「소방공무원인사배치」</strong> 클릭 (비밀번호 분실 시 관서 관리자에게 초기화 요청)</li>
+            <li><strong>가족사항 추가·삭제 원칙:</strong> 가족의 신규 추가·삭제는 <strong>e-사람에서 먼저 변경 후 시스템 '연계'</strong>로 불러와야 반영됩니다. 시스템 내에서는 생년월일 수정, <strong>「소방공무원 가족」</strong> 체크 및 성명 검색 등록, 증빙첨부만 가능하며 관리자 승인 후 적용됩니다.</li>
+            <li><strong>신청 화면 주요 기능:</strong>
+              <br />· <strong>[관서별 신청현황]:</strong> 우측 상단 버튼 클릭 시 관서별 현재 지원 현황 그래프 조회 가능
+              <br />· <strong>선택사항 입력:</strong> 희망근무형태 선택, 고충신청 토글, 참고사항(1,024자 이내), <strong>실거주 주소(300자 이내 — 관리자 참고용이며 출퇴근거리·점수 계산에는 미반영)</strong>
+            </li>
+          </ul>
+          <div class="coord-box">
+            <div class="coord-label">제출 후 수정 및 철회</div>
+            <strong>[신청하기]</strong> 제출 후에도 신청 마감일시까지는 전보신청 탭에서 <strong>수정하거나 [철회하기]</strong>가 가능합니다.
+          </div>
+        </article>
+
+        <!-- 입력안내 04 -->
+        <article class="agenda-card" data-category="sysguide" data-tags="all">
+          <div>
+            <div class="card-badges">
+              <span class="badge badge-solid-primary">입력 안내 04</span>
+              <span class="badge badge-outlined-tertiary">우선순위 점수 산출식</span>
+            </div>
+            <h3 class="card-title">인사배치 우선순위(전보점수) 산출 기준</h3>
+          </div>
+          <ul class="detail-list">
+            <li><strong>기본 산출식:</strong> <strong>(근무거리 × 거리가중치) + (현 관서 근무개월 × 100%)</strong><br />※ 근무거리는 연고지와 현 근무지 간 거리 기준</li>
+            <li><strong>거리 구간별 가중치:</strong> 초장거리(80km 이상) <strong>35%</strong> · 장거리(60~80km 미만) <strong>36%</strong> · 중거리(40~60km 미만) <strong>39%</strong> · 단거리(40km 미만) <strong>41%</strong></li>
+          </ul>
+
+          <div class="calc-box" aria-label="기본 전보점수 모의 계산기">
+            <div class="calc-row">
+              <div class="calc-field">
+                <label for="calc-dist">연고지~근무지 거리(km)</label>
+                <input type="number" id="calc-dist" class="calc-input" value="80" min="0" max="300" step="5" />
+              </div>
+              <div class="calc-field">
+                <label for="calc-months">현 관서 근무개월</label>
+                <input type="number" id="calc-months" class="calc-input" value="12" min="0" max="120" step="1" />
+              </div>
+              <div class="calc-result">
+                <span id="calc-weight-label">가중치 35%</span>
+                <span class="score-num" id="calc-output">40.00점</span>
+              </div>
+            </div>
+            <table class="mini-table" aria-label="주요 거리·근무기간별 동점 수준 비교표">
+              <thead>
+                <tr>
+                  <th>구분</th>
+                  <th>80km · 1년</th>
+                  <th>60km · 1년6월</th>
+                  <th>40km · 2년</th>
+                  <th>20km · 2년6월</th>
+                  <th>5km · 3년</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>기본점수</th>
+                  <td class="highlight-cell">40.00점</td>
+                  <td>39.60점</td>
+                  <td>39.60점</td>
+                  <td>38.20점</td>
+                  <td>38.05점</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
   </main>
 
   <!-- Footer -->
@@ -1395,7 +1778,7 @@
     <div class="container footer-inner">
       <div>
         <div class="footer-title">충남소방본부 인사제도 개편 공청회 요약보고서</div>
-        <div>근거: 충남소방본부 공청회 자료집(2026. 11.) 및 1·2차 공청회 생중계 · 최종 확정 내용은 본부 공식 시달 문서 기준</div>
+        <div>근거: 충남소방본부 공청회 자료집(2026. 11.), 1·2차 공청회 생중계, '27년 1월 정기인사 입력 안내 및 시스템 사용자교육 자료 · 최종 내용은 본부 공식 시달 문서 기준</div>
       </div>
       <div style="text-align: right;">
         <div style="color: #E6E8EA; font-weight: 700; margin-bottom: 2px;">작성자: 계룡소방서 현장대응단 소방장 이현준</div>
@@ -1508,6 +1891,29 @@
       document.getElementById('scroll-top').addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
+
+      // Score Calculator
+      const distInput = document.getElementById('calc-dist');
+      const monthsInput = document.getElementById('calc-months');
+      const weightLabel = document.getElementById('calc-weight-label');
+      const calcOutput = document.getElementById('calc-output');
+
+      function updateCalc() {
+        const d = Math.max(0, parseFloat(distInput.value) || 0);
+        const m = Math.max(0, parseFloat(monthsInput.value) || 0);
+        let w = 0.41;
+        if (d >= 80) w = 0.35;
+        else if (d >= 60) w = 0.36;
+        else if (d >= 40) w = 0.39;
+        const score = (d * w) + m;
+        weightLabel.textContent = '가중치 ' + Math.round(w * 100) + '%';
+        calcOutput.textContent = score.toFixed(2) + '점';
+      }
+
+      if (distInput && monthsInput) {
+        distInput.addEventListener('input', updateCalc);
+        monthsInput.addEventListener('input', updateCalc);
+      }
     })();
   </script>
 </body>
