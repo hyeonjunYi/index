@@ -3,1918 +3,266 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>충남소방본부 인사제도 개편 공청회 요약보고서</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <title>예산군 고덕면 오추리 공장 화재 상황보고</title>
   <style>
     :root {
-      --gray-5: #FAFAFA;
-      --gray-10: #F4F5F6;
-      --gray-20: #E6E8EA;
-      --gray-30: #CDD1D5;
-      --gray-40: #B1B8BE;
-      --gray-50: #8A949E;
-      --gray-60: #6D7882;
-      --gray-70: #58616A;
-      --gray-80: #464C53;
-      --gray-90: #33363D;
-      --gray-95: #1E2124;
-      --gray-100: #131416;
-
-      --primary-5: #F7FAFF;
-      --primary-10: #ECF2FE;
-      --primary-20: #D8E5FD;
-      --primary-30: #A3C2F8;
-      --primary-40: #5B92F4;
-      --primary-50: #256EF4;
-      --primary-60: #0B50D0;
-      --primary-70: #063A74;
-      --primary-80: #052B57;
-
-      --secondary-10: #EEF2F7;
-      --secondary-20: #D6E0EB;
-      --secondary-50: #39506C;
-      --secondary-70: #052B57;
-
-      --accent-10: #FCE9E9;
-      --accent-50: #E84B4B;
-      --accent-60: #C72B2B;
-
-      --info: #0B78CB;
-      --info-bg: #EBF5FD;
-      --success: #1F7A47;
-      --success-bg: #EAF6EF;
-      --warning: #C26900;
-      --warning-bg: #FDF3E6;
-      --danger: #D6322F;
-      --danger-bg: #FCECEB;
-
-      --bg-canvas: #FFFFFF;
-      --bg-subtle: var(--gray-10);
-      --bg-muted: var(--secondary-10);
-      --fg-1: var(--gray-100);
-      --fg-2: var(--gray-80);
-      --fg-3: var(--gray-60);
-      --fg-4: var(--gray-50);
-      --border-default: var(--gray-30);
-      --border-strong: var(--gray-50);
-
-      --shadow-1: 0 1px 2px rgba(19, 20, 22, 0.06), 0 1px 1px rgba(19, 20, 22, 0.04);
-      --shadow-2: 0 2px 6px rgba(19, 20, 22, 0.08), 0 1px 2px rgba(19, 20, 22, 0.04);
-
-      --radius-xs: 4px;
-      --radius-sm: 6px;
-      --radius-md: 8px;
-      --radius-lg: 10px;
-      --radius-xl: 12px;
-      --radius-pill: 999px;
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #b91c1c;
+      --accent-soft: #fef2f2;
+      --border: #e5e7eb;
+      --primary: #1e3a8a;
     }
-
-    body.high-contrast {
-      --bg-canvas: #131416;
-      --bg-subtle: #1E2124;
-      --bg-muted: #262A30;
-      --fg-1: #FFFFFF;
-      --fg-2: #E6E8EA;
-      --fg-3: #B1B8BE;
-      --fg-4: #8A949E;
-      --border-default: #464C53;
-      --border-strong: #8A949E;
-      --primary-5: #1A2B49;
-      --primary-10: #1A2B49;
-      --primary-20: #33528A;
-      --primary-50: #5B92F4;
-      --primary-60: #8AB4F8;
-      --primary-70: #A3C2F8;
-      --secondary-10: #1E242B;
-      --secondary-20: #333D4B;
-      --secondary-70: #A3C2F8;
-      --info-bg: #162B3D;
-      --success-bg: #152E21;
-      --warning-bg: #332411;
-      --danger-bg: #381818;
-      --accent-10: #381818;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    *:focus-visible {
-      outline: 2px solid var(--primary-50);
-      outline-offset: 2px;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-family: "Pretendard GOV", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
-      font-size: 16px;
-      line-height: 1.5;
-      color: var(--fg-1);
-      background-color: var(--bg-canvas);
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--bg-canvas);
-      color: var(--fg-1);
-      transition: background-color 180ms ease-out, color 180ms ease-out;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 20px 14px 40px;
     }
-
-    .skip-link {
-      position: absolute;
-      top: -60px;
-      left: 16px;
-      z-index: 1000;
-      background-color: var(--primary-50);
-      color: #FFFFFF;
-      padding: 8px 16px;
-      border-radius: var(--radius-xs);
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .skip-link:focus {
-      top: 12px;
-    }
-
     .container {
-      max-width: 1248px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 0 24px;
     }
-
-    /* Top Strip */
-    .top-strip {
-      background-color: var(--gray-100);
-      color: #FFFFFF;
-      min-height: 40px;
-      display: flex;
-      align-items: center;
-      border-bottom: 1px solid var(--gray-90);
-      font-size: 13px;
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+      margin-bottom: 16px;
     }
-    .top-strip-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 6px 0;
+    .header {
+      border-top: 5px solid var(--accent);
     }
-    .top-strip-left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: #E6E8EA;
-    }
-    .top-strip-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .btn-util {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      height: 30px;
-      padding: 0 10px;
-      border-radius: var(--radius-xs);
-      border: 1px solid var(--gray-70);
-      background-color: var(--gray-95);
-      color: #FFFFFF;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: background-color 150ms ease-out;
-    }
-    .btn-util:hover {
-      background-color: var(--gray-80);
-    }
-
-    /* Compact Masthead + Hero Header */
-    .hero-header {
-      background-color: var(--bg-muted);
-      border-bottom: 1px solid var(--border-default);
-      padding: 28px 0;
-    }
-    .hero-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-    .brand-group {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: var(--radius-md);
-      background-color: var(--primary-70);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    body.high-contrast .brand-mark {
-      background-color: var(--primary-50);
-      color: #131416;
-    }
-    .hero-title {
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--fg-1);
-      letter-spacing: -0.01em;
-      line-height: 1.25;
-    }
-    .hero-meta {
-      font-size: 14px;
-      color: var(--fg-2);
-      margin-top: 4px;
-    }
-    .hero-badges {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    /* Compact 4-Column KPI Strip */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-    }
-    .kpi-card {
-      background-color: var(--bg-canvas);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
-      box-shadow: var(--shadow-1);
-    }
-    .kpi-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--fg-3);
-      margin-bottom: 4px;
-    }
-    .kpi-value {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--primary-60);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-    }
-    .kpi-sub {
-      font-size: 12px;
-      color: var(--fg-2);
-      margin-top: 3px;
-    }
-
-    /* Sticky Control Bar */
-    .control-bar {
-      position: sticky;
-      top: 0;
-      z-index: 90;
-      background-color: var(--bg-canvas);
-      border-bottom: 1px solid var(--border-default);
-      box-shadow: var(--shadow-1);
-    }
-    .control-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 52px;
-      flex-wrap: wrap;
-      padding: 6px 0;
-    }
-    .tabs-list {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      overflow-x: auto;
-    }
-    .tab-btn {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      height: 40px;
-      padding: 0 14px;
-      background: transparent;
-      border: none;
-      border-bottom: 3px solid transparent;
-      font-family: inherit;
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--fg-3);
-      cursor: pointer;
-      white-space: nowrap;
-      transition: color 150ms ease-out, border-color 150ms ease-out;
-    }
-    .tab-btn:hover {
-      color: var(--fg-1);
-    }
-    .tab-btn.active {
-      color: var(--primary-60);
-      font-weight: 700;
-      border-bottom-color: var(--primary-50);
-    }
-    .tab-count {
-      padding: 1px 7px;
-      border-radius: var(--radius-pill);
-      background-color: var(--bg-subtle);
-      color: var(--fg-2);
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .tab-btn.active .tab-count {
-      background-color: var(--primary-10);
-      color: var(--primary-60);
-    }
-
-    /* Search Input */
-    .search-box {
-      position: relative;
-      display: flex;
-      align-items: center;
-      width: 260px;
-      max-width: 100%;
-    }
-    .search-icon {
-      position: absolute;
-      left: 10px;
-      color: var(--fg-3);
-      pointer-events: none;
-    }
-    .search-input {
-      width: 100%;
-      height: 36px;
-      padding: 0 32px;
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-canvas);
-      color: var(--fg-1);
-      font-family: inherit;
-      font-size: 14px;
-    }
-    .search-input:focus {
-      border-color: var(--primary-50);
-      box-shadow: 0 0 0 2px var(--primary-10);
-    }
-    .search-clear {
-      position: absolute;
-      right: 6px;
-      width: 22px;
-      height: 22px;
-      border: none;
-      background: transparent;
-      color: var(--fg-3);
-      cursor: pointer;
-      display: none;
-      align-items: center;
-      justify-content: center;
-    }
-    .search-clear.visible {
-      display: inline-flex;
-    }
-
-    /* Main Content */
-    main {
-      padding: 32px 0 56px;
-    }
-    .section-block {
-      margin-bottom: 40px;
-    }
-    .section-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--fg-1);
-      margin-bottom: 18px;
-      flex-wrap: wrap;
-    }
-    .section-title {
-      font-size: 21px;
-      font-weight: 700;
-      color: var(--fg-1);
-    }
-
-    /* Badges */
     .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 8px;
-      border-radius: var(--radius-xs);
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
       font-size: 12px;
-      font-weight: 700;
-      white-space: nowrap;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
     }
-    .badge-outlined-primary {
-      border: 1px solid var(--primary-50);
-      color: var(--primary-60);
-      background-color: var(--bg-canvas);
-    }
-    .badge-outlined-tertiary {
-      border: 1px solid var(--border-default);
-      color: var(--fg-2);
-      background-color: var(--bg-canvas);
-    }
-    .badge-solid-primary {
-      background-color: var(--primary-50);
-      color: #FFFFFF;
-    }
-    .badge-solid-pastel {
-      background-color: var(--primary-10);
-      color: var(--primary-70);
-    }
-    .badge-accent {
-      background-color: var(--accent-10);
-      color: var(--accent-60);
-      border: 1px solid rgba(199, 43, 43, 0.25);
-    }
-
-    /* Compact Overview Grid (Schedule + System Updates) */
-    .overview-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 16px;
-    }
-    .table-wrap {
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      background-color: var(--bg-canvas);
-      overflow-x: auto;
-    }
-    table.krds-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 14px;
-    }
-    table.krds-table thead th {
-      background-color: var(--bg-subtle);
-      color: var(--fg-1);
-      font-weight: 700;
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--secondary-70);
-    }
-    table.krds-table tbody td {
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--gray-20);
-      color: var(--fg-2);
-      vertical-align: top;
-    }
-    body.high-contrast table.krds-table tbody td {
-      border-bottom-color: var(--border-default);
-    }
-    table.krds-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-    .td-strong {
-      color: var(--fg-1);
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .sys-card {
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .sys-card-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--fg-1);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .sys-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 13.5px;
-      color: var(--fg-2);
-    }
-    .sys-list li strong {
-      color: var(--fg-1);
-    }
-
-    /* Step Indicator Grid (6-step procedure) */
-    .step-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-    .step-card {
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .step-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background-color: var(--primary-50);
-      color: #FFFFFF;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .step-title {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--fg-1);
-      line-height: 1.3;
-    }
-    .step-desc {
-      font-size: 12.5px;
-      color: var(--fg-2);
-      line-height: 1.4;
-    }
-
-    /* Alert Banner (KRDS) */
-    .alert-banner {
-      background-color: var(--info-bg);
-      border: 1px solid rgba(11, 120, 203, 0.3);
-      border-radius: var(--radius-md);
-      padding: 12px 16px;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 13.5px;
-      color: var(--fg-2);
-      margin-bottom: 16px;
-    }
-    .alert-banner strong {
-      color: var(--fg-1);
-    }
-
-    /* Filter Chips */
-    .chip-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-    }
-    .chip-label {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--fg-2);
-      margin-right: 4px;
-    }
-    .chip {
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-default);
-      background-color: var(--bg-canvas);
-      color: var(--fg-2);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-    }
-    .chip:hover {
-      border-color: var(--fg-3);
-    }
-    .chip.active {
-      background-color: var(--primary-10);
-      border-color: var(--primary-50);
-      color: var(--primary-60);
-      font-weight: 700;
-    }
-
-    /* Agenda Cards Grid */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-    }
-    .agenda-card {
-      background-color: var(--bg-canvas);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      box-shadow: var(--shadow-1);
-      transition: border-color 150ms ease-out, box-shadow 150ms ease-out;
-    }
-    .agenda-card:hover {
-      border-color: var(--primary-50);
-      box-shadow: var(--shadow-2);
-    }
-    .agenda-card.full-span {
-      grid-column: 1 / -1;
-    }
-    .card-badges {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
+    h1 {
+      font-size: 22px;
+      line-height: 1.35;
       margin-bottom: 6px;
     }
-    .card-title {
-      font-size: 17px;
-      font-weight: 700;
-      line-height: 1.35;
-      color: var(--fg-1);
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
     }
-
-    /* Compact Survey Meter */
-    .survey-box {
-      background-color: var(--bg-subtle);
-      border-radius: var(--radius-sm);
-      padding: 8px 12px;
-    }
-    .survey-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12px;
-      margin-bottom: 5px;
-      gap: 8px;
-    }
-    .survey-stat {
-      font-weight: 700;
-      color: var(--primary-60);
-      font-variant-numeric: tabular-nums;
-    }
-    .progress-track {
-      width: 100%;
-      height: 6px;
-      background-color: var(--gray-20);
-      border-radius: var(--radius-pill);
-      overflow: hidden;
-      display: flex;
-    }
-    body.high-contrast .progress-track {
-      background-color: var(--gray-80);
-    }
-    .progress-fill-primary {
-      height: 100%;
-      background-color: var(--primary-50);
-    }
-    .progress-fill-secondary {
-      height: 100%;
-      background-color: var(--secondary-50);
-    }
-
-    /* Bullet List */
-    .detail-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      font-size: 14.5px;
-      color: var(--fg-2);
-    }
-    .detail-list li {
-      position: relative;
-      padding-left: 12px;
-      line-height: 1.5;
-    }
-    .detail-list li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 8px;
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background-color: var(--primary-50);
-    }
-    .detail-list strong {
-      color: var(--fg-1);
-      font-weight: 700;
-    }
-
-    /* Coordination Callout */
-    .coord-box {
-      margin-top: auto;
-      background-color: var(--primary-5);
-      border: 1px solid var(--primary-20);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      font-size: 13.5px;
-      color: var(--fg-2);
-      line-height: 1.45;
-    }
-    .coord-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary-60);
-      margin-bottom: 2px;
-    }
-
-    /* Case Grid (4 Wish-Station Application Cases) */
-    .case-grid {
+    .grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
     }
-    .case-item {
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      font-size: 13.5px;
-      color: var(--fg-2);
+    .stat {
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
     }
-    .case-title {
-      font-weight: 700;
-      color: var(--fg-1);
-      margin-bottom: 3px;
-      font-size: 14px;
-    }
-
-    /* Keyboard shortcut tag */
-    kbd {
-      display: inline-block;
-      padding: 1px 6px;
-      font-family: inherit;
+    .stat .label {
       font-size: 12px;
-      font-weight: 700;
-      color: var(--fg-1);
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-xs);
-    }
-
-    /* Score Calculator & Mini Table */
-    .calc-box {
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .calc-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1.1fr;
-      gap: 10px;
-      align-items: end;
-    }
-    .calc-field label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--fg-2);
+      color: var(--muted);
       margin-bottom: 4px;
     }
-    .calc-input {
-      width: 100%;
-      height: 36px;
-      padding: 0 10px;
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-canvas);
-      color: var(--fg-1);
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .calc-result {
-      height: 36px;
-      padding: 0 12px;
-      border-radius: var(--radius-sm);
-      background-color: var(--primary-10);
-      border: 1px solid var(--primary-30);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-      color: var(--primary-70);
-      font-weight: 700;
-    }
-    .calc-result span.score-num {
+    .stat .value {
       font-size: 16px;
-      color: var(--primary-60);
-      font-variant-numeric: tabular-nums;
+      font-weight: 700;
     }
-    .mini-table {
+    .stat .value.danger { color: var(--accent); }
+    h2 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      color: var(--primary);
+      border-left: 4px solid var(--primary);
+      padding-left: 10px;
+    }
+    table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 12.5px;
-      text-align: center;
-      border: 1px solid var(--border-default);
-    }
-    .mini-table th, .mini-table td {
-      padding: 6px 8px;
-      border: 1px solid var(--gray-20);
-    }
-    body.high-contrast .mini-table th, body.high-contrast .mini-table td {
-      border-color: var(--border-default);
-    }
-    .mini-table th {
-      background-color: var(--bg-subtle);
-      color: var(--fg-1);
-      font-weight: 700;
-    }
-    .mini-table td {
-      color: var(--fg-2);
-      font-variant-numeric: tabular-nums;
-    }
-    .mini-table td.highlight-cell {
-      background-color: var(--primary-10);
-      color: var(--primary-60);
-      font-weight: 700;
-    }
-    @media (max-width: 640px) {
-      .calc-row {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* Lifecycle Model Grid */
-    .model-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-    .model-item {
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
-      background-color: var(--bg-subtle);
-    }
-    .model-item.recommended {
-      background-color: var(--bg-canvas);
-      border: 2px solid var(--primary-50);
-    }
-    .model-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 4px;
-      gap: 6px;
-    }
-    .model-name {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--fg-1);
-    }
-    .model-ratio {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--primary-60);
-      margin-bottom: 4px;
-    }
-    .model-desc {
-      font-size: 13px;
-      color: var(--fg-2);
-      line-height: 1.45;
-    }
-
-    /* Accordion */
-    .accordion {
-      border-top: 1px solid var(--border-strong);
-      margin-top: 16px;
-    }
-    .accordion-item {
-      border-bottom: 1px solid var(--border-default);
-    }
-    .accordion-trigger {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 4px;
-      background: transparent;
-      border: none;
-      font-family: inherit;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--fg-1);
-      text-align: left;
-      cursor: pointer;
-    }
-    .accordion-trigger:hover {
-      color: var(--primary-60);
-    }
-    .accordion-chevron {
-      transition: transform 180ms ease-out;
-      flex-shrink: 0;
-    }
-    .accordion-item.open .accordion-chevron {
-      transform: rotate(180deg);
-    }
-    .accordion-panel {
-      display: none;
-      padding: 0 4px 16px;
-    }
-    .accordion-item.open .accordion-panel {
-      display: block;
-    }
-
-    /* Empty State */
-    .empty-state {
-      display: none;
-      text-align: center;
-      padding: 40px 20px;
-      border: 1px solid var(--border-default);
-      border-radius: var(--radius-lg);
-      background-color: var(--bg-subtle);
-      margin-bottom: 24px;
-    }
-    .empty-state.visible {
-      display: block;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--gray-100);
-      color: #B1B8BE;
-      padding: 24px 0;
-      font-size: 12.5px;
-      border-top: 1px solid var(--gray-90);
-    }
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .footer-title {
-      color: #FFFFFF;
       font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 4px;
     }
-
-    /* Top Button */
-    .top-btn {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background-color: var(--bg-canvas);
-      border: 1px solid var(--border-strong);
-      color: var(--fg-1);
-      box-shadow: var(--shadow-2);
+    th, td {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      width: 120px;
+      color: var(--muted);
+      font-weight: 600;
+      background: #fafafa;
+    }
+    .map-links {
       display: flex;
-      align-items: center;
-      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
       cursor: pointer;
-      z-index: 80;
     }
-    .top-btn:hover {
-      border-color: var(--primary-50);
-      color: var(--primary-60);
+    .btn:hover { background: #f3f4f6; }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
     }
-
-    @media (max-width: 1023px) {
-      .kpi-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .step-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      .overview-grid, .cards-grid, .model-grid, .case-grid {
-        grid-template-columns: 1fr;
-      }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .source-list {
+      list-style: none;
+      font-size: 14px;
     }
-
-    @media (max-width: 640px) {
-      .hero-title {
-        font-size: 21px;
-      }
-      .kpi-grid, .step-grid {
-        grid-template-columns: 1fr;
-      }
-      .search-box {
-        width: 100%;
-      }
+    .source-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
     }
-
+    .source-list li:last-child { border-bottom: none; }
+    .source-list a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .source-list a:hover { text-decoration: underline; }
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
     @media print {
-      .top-strip, .control-bar, .chip-row, .top-btn {
-        display: none !important;
-      }
-      body {
-        background: #FFFFFF !important;
-        color: #131416 !important;
-        font-size: 12px;
-      }
-      .agenda-card {
-        break-inside: avoid;
-        box-shadow: none !important;
-      }
-      .accordion-panel {
-        display: block !important;
-      }
+      body { background: #fff; padding: 0; }
+      .card { box-shadow: none; border-color: #d1d5db; }
+      .actions, .map-links { display: none; }
     }
   </style>
 </head>
 <body>
-  <a href="#main-content" class="skip-link">본문 바로가기</a>
+  <div class="container">
+    <section class="card header">
+      <span class="badge">상황보고 · 대응 1단계(일시적)</span>
+      <h1>충남 예산군 고덕면 오추리 872-1 공장 폭발·화재</h1>
+      <p class="meta">기준일시: 2026.12.29. 11:30 보도 기준 | 대상(확인 중): 씨에스아이엠</p>
 
-  <!-- Top Utility Bar -->
-  <div class="top-strip" role="region" aria-label="화면 설정 및 인쇄">
-    <div class="container top-strip-inner">
-      <div class="top-strip-left">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-          <polyline points="14 2 14 8 20 8"></polyline>
-        </svg>
-        <span>충남소방본부 인사제도 개편 공청회 1, 2차 생중계 핵심정리</span>
+      <div class="grid">
+        <div class="stat">
+          <div class="label">발생일시</div>
+          <div class="value">2026.12.29. 10:46</div>
+        </div>
+        <div class="stat">
+          <div class="label">인명피해</div>
+          <div class="value danger">화상 2 · 연락두절 1</div>
+        </div>
+        <div class="stat">
+          <div class="label">동원인력 / 장비</div>
+          <div class="value">41명 / 25대</div>
+        </div>
+        <div class="stat">
+          <div class="label">진화 소요</div>
+          <div class="value">약 25분(완료)</div>
+        </div>
       </div>
-      <div class="top-strip-actions">
-        <button type="button" class="btn-util" id="toggle-contrast" aria-pressed="false">
-          <span id="contrast-label">선명한 화면 모드</span>
-        </button>
-        <button type="button" class="btn-util" onclick="window.print()">
-          <span>인쇄 / PDF 저장</span>
-        </button>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" onclick="window.print()">인쇄 / PDF 저장</button>
+        <button class="btn" type="button" onclick="copySummary()">요약 문구 복사</button>
       </div>
-    </div>
+    </section>
+
+    <section class="card">
+      <h2>발생 개요 및 대응 현황</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th>발생일시</th>
+            <td>2026.12.29. 10:46경</td>
+          </tr>
+          <tr>
+            <th>발생장소</th>
+            <td>
+              충청남도 예산군 고덕면 오추리 872-1 (화학물질 제조 공장)
+              <div class="map-links">
+                <a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a>
+                <a class="btn" href="https://map.kakao.com/link/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">카카오맵 보기</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <th>업체명</th>
+            <td>씨에스아이엠 (공식 상호·지번 일치 여부 확인 필요)</td>
+          </tr>
+          <tr>
+            <th>인명피해</th>
+            <td>화상 2명 구조, 1명 연락 두절 (추가 인명피해 조사 중)</td>
+          </tr>
+          <tr>
+            <th>대응현황</th>
+            <td>한때 대응 1단계 발령 / 인원 41명·소방차 25대 투입 / 25분 만에 진화 완료</td>
+          </tr>
+          <tr>
+            <th>원인·피해</th>
+            <td>정확한 화재·폭발 원인 및 재산피해 규모 조사 중</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>참고 보도 출처</h2>
+      <ul class="source-list">
+        <li>
+          <a href="https://ichannela.com/news/detail/000000566577.do" target="_blank" rel="noopener noreferrer">채널A 뉴스 — [속보]예산 화학공장 폭발·화재…1명 연락 두절·2명 부상</a>
+          <div class="meta">2026.12.29. 11:30 보도 (확인 완료)</div>
+        </li>
+        <li>
+          <a href="https://www.news1.kr/local/daejeon-chungnam/6401471" target="_blank" rel="noopener noreferrer">뉴스1 — 예산 화학공장서 폭발·화재…2명 화상·1명 연락두절(2보)</a>
+          <div class="meta">2026.12.29. 11:18 보도 (확인 완료)</div>
+        </li>
+        <li>
+          <a href="https://www.nocutnews.co.kr/news/6628372?utm_source=naver&utm_medium=article&utm_campaign=20261229112614" target="_blank" rel="noopener noreferrer">노컷뉴스 — 관련 보도 원문 링크</a>
+          <div class="meta">접근 제한으로 본문 미확인 (원문 링크만 수록)</div>
+        </li>
+      </ul>
+      <p class="note">※ 본 페이지는 언론 보도 기반 사실관계 요약 및 출처 링크로 구성되었습니다.</p>
+    </section>
   </div>
-
-  <!-- Compact Header & KPI Strip -->
-  <header class="hero-header">
-    <div class="container">
-      <div class="hero-top">
-        <div class="brand-group">
-          <div class="brand-mark" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"></path>
-              <polyline points="9 12 11 14 15 10"></polyline>
-            </svg>
-          </div>
-          <div>
-            <h1 class="hero-title">충남소방본부 인사제도 개편 공청회 요약보고서</h1>
-            <div class="hero-meta">계룡소방서 현장대응단 · 공청회 1·2차 조율안 및 '27년 1월 정기인사 시스템 입력 안내 반영</div>
-          </div>
-        </div>
-        <div class="hero-badges">
-          <span class="badge badge-solid-primary">시스템 시범운영: 12. 1.(화) ~ 12. 6.(일) 12:00</span>
-          <span class="badge badge-outlined-primary">정기인사: 2027. 1. 1. 시행</span>
-        </div>
-      </div>
-
-      <div class="kpi-grid" aria-label="핵심 지표">
-        <div class="kpi-card">
-          <div class="kpi-label">인사관리규정 개정 (9건)</div>
-          <div class="kpi-value">2027. 1. 1. 적용</div>
-          <div class="kpi-sub">시행일부터 기간 기산 (소급 미적용)</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">구급대원 보직관리 (4건)</div>
-          <div class="kpi-value">2027년 시범운영</div>
-          <div class="kpi-sub">1년 보완 후 2028년 정식 시행</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">시스템 시범입력 (소방위 이하)</div>
-          <div class="kpi-value">12. 1. ~ 12. 6. 12:00</div>
-          <div class="kpi-sub">오류 보완 후 12. 7.(월)부터 정식 신청</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">구급 vs 진압 업무하중</div>
-          <div class="kpi-value">6.27 vs 5.2</div>
-          <div class="kpi-sub">진압 30년 하중에 구급 25년 도달</div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Sticky Navigation & Search Bar -->
-  <div class="control-bar">
-    <div class="container control-inner">
-      <nav class="tabs-list" aria-label="안건 분류 탭">
-        <button type="button" class="tab-btn active" data-tab="all">
-          <span>전체 보기</span>
-          <span class="tab-count">17</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="overview">
-          <span>추진 일정·전산 개편</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="reg">
-          <span>Ⅰ. 인사관리규정</span>
-          <span class="tab-count">9</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="ems">
-          <span>Ⅱ. 구급대원 보직관리</span>
-          <span class="tab-count">4</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="sysguide">
-          <span>Ⅲ. 시스템 입력 안내</span>
-          <span class="tab-count">4</span>
-        </button>
-      </nav>
-
-      <div class="search-box">
-        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input type="search" id="keyword-search" class="search-input" placeholder="키워드 검색 (잔류희망, 소방경, 다자녀, 5년)" aria-label="안건 키워드 검색" />
-        <button type="button" id="clear-search" class="search-clear" aria-label="검색어 지우기">×</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main Content -->
-  <main id="main-content" class="container">
-
-    <div id="empty-state" class="empty-state" role="status">
-      <p style="font-size: 15px; font-weight: 700; color: var(--fg-1);">일치하는 검색 결과가 없습니다.</p>
-    </div>
-
-    <!-- Section 1: Schedule & System Updates -->
-    <section class="section-block" data-section="overview" aria-labelledby="sec-overview">
-      <div class="section-header">
-        <h2 id="sec-overview" class="section-title">1. 추진 일정 및 인사배치 시스템 개편</h2>
-        <span class="badge badge-solid-pastel">신뢰보호 원칙 · 유예조항 적용</span>
-      </div>
-
-      <div class="overview-grid">
-        <div class="table-wrap">
-          <table class="krds-table">
-            <thead>
-              <tr>
-                <th scope="col">구분</th>
-                <th scope="col">인사관리규정 개정(안)</th>
-                <th scope="col">구급대원 보직관리 계획(안)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="td-strong">후속 절차</td>
-                <td>최종 의견조회 → 인사위원회 의결 → 입법(약 30일)</td>
-                <td>전 직원 설문조사 → 12월 중순 최종 계획 시달</td>
-              </tr>
-              <tr>
-                <td class="td-strong">적용 시기</td>
-                <td><strong>2027. 1. 1. 정기인사</strong>부터 즉시 적용</td>
-                <td><strong>2027년 1년 시범운영</strong> 후 <strong>2028년 정식 시행</strong></td>
-              </tr>
-              <tr>
-                <td class="td-strong">경과 조치</td>
-                <td>기존 보직 기간 소급 미적용 (2027. 1. 1.부터 기산)</td>
-                <td>유예조항 적용 (현 내근·타 보직자 강제 복귀 없음)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="sys-card">
-          <div class="sys-card-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary-50)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="12" y1="16" x2="12" y2="12"></line>
-              <line x1="12" y1="8" x2="12.01" y2="8"></line>
-            </svg>
-            <span>인사배치 시스템 주요 개편사항</span>
-          </div>
-          <ul class="sys-list">
-            <li><strong>실거주 주소 기재란 개설:</strong> 참고사항란 하단에 실거주지(00도 00시·군) 수기 입력</li>
-            <li><strong>예상점수 확인 탭 개설:</strong> 전보신청 탭 좌측 배치 (매일 00:05 기준 자동 계산)</li>
-            <li><strong>소방가족 필수 입력:</strong> 가족사항 탭에서 생년월일 및 충남소속 소방가족 등록</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 2: Agenda I - Personnel Management Regulation -->
-    <section class="section-block" data-section="reg" aria-labelledby="sec-reg">
-      <div class="section-header">
-        <h2 id="sec-reg" class="section-title">2. [안건 Ⅰ] 인사관리규정 개정(안) 핵심 요약 (9건)</h2>
-        <span class="badge badge-outlined-primary">설문 응답 1,770명</span>
-      </div>
-
-      <div class="chip-row" role="group" aria-label="대상별 필터">
-        <span class="chip-label">대상별 필터:</span>
-        <button type="button" class="chip active" data-filter="all">전체 (9건)</button>
-        <button type="button" class="chip" data-filter="field">전 직원·가족·육아</button>
-        <button type="button" class="chip" data-filter="officer">소방경·소방령·소방정</button>
-        <button type="button" class="chip" data-filter="promo">근속승진·교류·직속</button>
-      </div>
-
-      <div class="cards-grid">
-        <!-- 안건 01 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 01</span>
-              <span class="badge badge-outlined-tertiary">제3조·제11조 개정</span>
-            </div>
-            <h3 class="card-title">친족관계 정의 확대 및 동일관서 근무 제한</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 91.5% (1,620명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 91.5%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>범위 확대:</strong> 배우자·직계비속 → <strong>배우자·직계존비속 + 형제·자매(2촌)</strong>까지 확대 추진</li>
-            <li><strong>제한 기준:</strong> 친족이 <strong>소방령 이상</strong> 또는 <strong>인사부서(행정팀장·주임)</strong> 근무 시 동일관서 제한</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 보완</div>
-            사전 신고 후 6개월 유예 시 타서 전보 · 육아 부부 등 불가피한 전보자는 <strong>최인근 관서·희망 센터 우선 배치</strong> 검토
-          </div>
-        </article>
-
-        <!-- 안건 02 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 02</span>
-              <span class="badge badge-outlined-tertiary">제8조 제2항 신설</span>
-            </div>
-            <h3 class="card-title">일근제(내근) 근무자 순환보직 예외 기준 마련</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 84.0% (1,486명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 84.0%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>예외 허용:</strong> 소방위 이하 일근제 승진 시 <strong>질병·육아 사유가 있는 경우 연속 내근 배치</strong> 허용</li>
-            <li><strong>특채 원칙:</strong> 소방관련학과·건축·화학 특채자는 현장 1년 후 <strong>5년간 해당 전문분야 우선 배치</strong></li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 보완</div>
-            관서별 내근 기피에 따른 비자발적 강제 배치를 막기 위해 <strong>본부 차원의 자발성 검증(동의서 등)</strong> 도입
-          </div>
-        </article>
-
-        <!-- 안건 03 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 03</span>
-              <span class="badge badge-outlined-tertiary">제12조 제3항 개정</span>
-            </div>
-            <h3 class="card-title">다자녀 소방공무원 인사 전보 우대 신설</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 77.6% (1,373명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 77.6%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>우대 신설:</strong> 기존 한부모가족(6점) 외 <strong>다자녀 가정 양육 공무원</strong> 전보 가점 명문화</li>
-            <li><strong>적용 범위:</strong> 역차별 방지를 위해 희망 부서가 아닌 <strong>'희망 소방관서' 단위</strong>로 한정 적용</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 조율안</div>
-            <strong>초등학교 6학년 이하 자녀</strong> 기준 <strong>2자녀 6점 · 3자녀 이상 9점</strong> 차등 가점 부여
-          </div>
-        </article>
-
-        <!-- 안건 04 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field promo">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 04</span>
-              <span class="badge badge-outlined-tertiary">제13조 제3항 신설</span>
-            </div>
-            <h3 class="card-title">근속승진자 전보 예외 기준 마련</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 88.4% (1,564명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 88.4%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>선택권 부여:</strong> 현 관서 전입 후 <strong>1년 미만 내 근속승진</strong> 시 본인 희망에 따라 <strong>현 관서 잔류 또는 전보 선택</strong></li>
-            <li><strong>목적:</strong> 비연고지 대기 후 희망 관서 전입 직후 단기 재전보되는 불합리 해소</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 보완</div>
-            근속승진 직전(6개월 전 등) 계룡·예산 등 인기 밀집 관서로 미리 이동해 잔류하는 편법 방지 기준 병행
-          </div>
-        </article>
-
-        <!-- 안건 05 -->
-        <article class="agenda-card" data-category="reg" data-tags="all officer">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 05</span>
-              <span class="badge badge-outlined-tertiary">제13조·제16조 개정</span>
-            </div>
-            <h3 class="card-title">소방정·소방령 전보기준 변경 및 예외 기준</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 89.6% (1,586명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 89.6%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>소방정:</strong> 본부 내 부서 이동을 타 관서 전보와 동일 인정 (1년 6개월 원칙, 정년 1년 이내 별도 기준)</li>
-            <li><strong>소방령 승진 예외 축소:</strong> 정년 1년 이하 승진자 전보 예외를 <strong>비선호 소방관서 근무자로 한정</strong></li>
-            <li><strong>소방령 보직:</strong> 동일 관서 4년·동일 보직 2년 이내 (관서 내 과·단·센터 이동 1회 허용, 본부 총 6년)</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 핵심 쟁점</div>
-            정년 도래 소방령 연고지(고향) 배려 기간(<strong>현행 1년 유지 vs 1년 6개월~2년 확대</strong>)은 최종 의견조회 후 확정
-          </div>
-        </article>
-
-        <!-- 안건 06 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field promo">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 06</span>
-              <span class="badge badge-outlined-tertiary">제20조 개정</span>
-            </div>
-            <h3 class="card-title">소방위 이하 보직관리위원회 심의 대상 확대</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">찬성 88.1% (1,560명)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 88.1%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>심의 확대:</strong> 기존 '전입심사위원회'를 <strong>'보직관리위원회'</strong>로 통합하고 직속기관 전입 선발까지 확대</li>
-            <li><strong>대상 기관:</strong> 본부 외 <strong>충청소방학교 · 119특수대응단 · 충청남도 안전체험관</strong> 전입자 선발 일원화</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 보완</div>
-            특수대응단(수난·화학·도시탐색 등) 및 안전체험관(외국어 등)의 전문 직무 요건은 해당 기관과 사전 협의 반영
-          </div>
-        </article>
-
-        <!-- 안건 07 -->
-        <article class="agenda-card" data-category="reg" data-tags="all field promo">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 07</span>
-              <span class="badge badge-outlined-tertiary">신설 규정</span>
-            </div>
-            <h3 class="card-title">노동조합 책임자의 타 관서 전보 유예</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">해당 임기만(연임불가) 64.7%</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 64.7%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>적용 대상:</strong> 개별 소방관서 노조 대표(지회장 등 관서별 대표 1인 한정, 충남 전체 대표 제외)</li>
-            <li><strong>한시적 유예:</strong> 임기 중 승진 시 <strong>해당 임기(3년) 내에서만 전보를 유예</strong>하며, 임기 종료 즉시 타서 전보</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 원칙</div>
-            전보 면제가 아닌 잔여 임기 내 유예이며, 선호 밀집 관서 장기 잔류 방지를 위해 <strong>연임 시 추가 유예 불허</strong>
-          </div>
-        </article>
-
-        <!-- 안건 08 -->
-        <article class="agenda-card" data-category="reg" data-tags="all officer">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 08</span>
-              <span class="badge badge-outlined-tertiary">제16조 제1항 제3호 신설</span>
-            </div>
-            <h3 class="card-title">소방경 보직기간 제한 규정 신설</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">2년 제한 44.3% (1순위)</span>
-            </div>
-            <div class="progress-track">
-              <div class="progress-fill-primary" style="width: 44.3%;"></div>
-              <div class="progress-fill-secondary" style="width: 33.6%;"></div>
-            </div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>기본 기준:</strong> 동일 보직 <strong>최대 2년 이내 제한</strong> (서장 교체 등 불가피한 경우 ±6개월 가감 가능)</li>
-            <li><strong>기산 원칙:</strong> <strong>2027. 1. 1. 시행 시점부터 기산</strong>(소급 미적용) · 관서·센터 변경 시 다른 보직 인정</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">1차 → 2차 공청회 완화 결과</div>
-            현장 지휘 안정 및 특수직군 여건을 감안해 <strong>본부 조정관·일선 내근 팀장에 우선 강행 적용</strong>하고, <strong>센터장·부센터장은 인사권자 권고 규정</strong>으로 운영
-          </div>
-        </article>
-
-        <!-- 안건 09 -->
-        <article class="agenda-card full-span" data-category="reg" data-tags="all field promo">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">안건 09</span>
-              <span class="badge badge-outlined-tertiary">의견조회 · 시·도 인사교류</span>
-            </div>
-            <h3 class="card-title">시·도 인사교류 우선순위 기준 객관화</h3>
-          </div>
-          <div class="survey-box">
-            <div class="survey-header">
-              <span>설문 결과</span>
-              <span class="survey-stat">개정 필요 53.0% (매우 필요 34.2% + 필요 18.8%)</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill-primary" style="width: 53.0%;"></div></div>
-          </div>
-          <ul class="detail-list">
-            <li><strong>현황:</strong> 1:1 교류 원칙상 충남 전입 희망자(연 20~30명, 세종·대전 0명) 대비 전출 희망자(200명 이상)가 과다</li>
-            <li><strong>개선 방향:</strong> 인사 직전 우울증 등 주관적 질병 진단서로 순위를 역전시키는 편법을 차단하기 위해 <strong>질병 가점을 폐지하고 '장기 신청(대기) 순'으로 우선순위 객관화</strong></li>
-          </ul>
-        </article>
-      </div>
-
-      <!-- Accordion: Extra Notes -->
-      <div class="accordion">
-        <div class="accordion-item">
-          <button type="button" class="accordion-trigger" aria-expanded="false">
-            <span>참고: 개정안 전문 기타 정비 사항 (육아휴직 사전신청 · 비위자 전보 · 승진심사위 구성)</span>
-            <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="accordion-panel">
-            <ul class="detail-list">
-              <li><strong>육아휴직 사전 신청 의무 (제12조 제4항):</strong> 휴직 예정일 <strong>1개월 전까지</strong> 신청 의무화 (긴급 질병·사고 제외)</li>
-              <li><strong>비위자 전보 기준 정비 (제16조 제2항):</strong> 일률적 원거리 전보 문구를 삭제하고, 징계(불문경고 포함)·품위유지 위반·감사 조치 요구 시 위반 정도와 인력 여건을 고려해 타 관서 전보</li>
-              <li><strong>보통승진심사위원회 외부위원 명문화 (제23조의2):</strong> 소방정 승진심사위(7명 중 외부 3명), 소방령 승진심사위(9명 중 외부 2명) 구성 명시</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 3: Agenda II - EMS Personnel Position Management -->
-    <section class="section-block" data-section="ems" aria-labelledby="sec-ems">
-      <div class="section-header">
-        <h2 id="sec-ems" class="section-title">3. [안건 Ⅱ] 구급대원 보직관리 계획(안) 핵심 요약 (4건)</h2>
-        <span class="badge badge-solid-pastel">2027. 1. 3인 구급대·2인 자격자 100% 완성</span>
-      </div>
-
-      <div class="cards-grid">
-        <!-- 구급 01 -->
-        <article class="agenda-card" data-category="ems" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">구급 01</span>
-              <span class="badge badge-outlined-tertiary">직무전환 기준 및 보직 창출</span>
-            </div>
-            <h3 class="card-title">고령·장기 구급대원 보직전환 기준 정립</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>현황:</strong> 11년 이상 장기 탑승자 157명(최장 25년 4월) · 연간 업무하중은 구급대(6.27)가 진압대(5.2)보다 약 20% 높음</li>
-            <li><strong>전환 보직 창출:</strong> 상황실(구상팀), 소방학교 교관, 안전체험관, 각 서 구급지도관(슈퍼바이저), 청사관리(여성 배려) 및 진압·펌뷸런스·운전·화재조사(남성 확장)</li>
-            <li><strong>계속 탑승 우대:</strong> 정년기에도 구급 탑승 희망 시 <strong>3인 전원 자격자 구급대 우선 배치</strong> 등 인센티브 부여</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">2차 공청회 구체화</div>
-            단순 연령·연수 대신 <strong>①연령 + ②탑승 경력 + ③관서별 출동량(격무도)을 점수화·계량화</strong>하여 격무지 대원의 조기 순환 지원
-          </div>
-        </article>
-
-        <!-- 구급 02 -->
-        <article class="agenda-card" data-category="ems" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">구급 02</span>
-              <span class="badge badge-outlined-tertiary">의무 탑승 기간</span>
-            </div>
-            <h3 class="card-title">최초 임용 후 필수 현장근무기간 기준 설정</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>추진 배경:</strong> 2019~2021년 임용 5년 경과자(206명)의 평균 탑승기간이 4년 6개월(최저 6개월)에 그치고 타 직무자 53%가 행정에 편중된 형평성 해소</li>
-            <li><strong>의무 기간:</strong> 신규 경력채용자는 <strong>최초 임용 후 최소 5년간 구급차 의무 탑승</strong> 추진 (구급 내근 포함 여부는 설문 확정)</li>
-            <li><strong>중도 전환 검증:</strong> 질병·트라우마(PTSD 등) 시 전문의 소견·치료 이력 기반 <strong>보직관리위원회 심의를 거쳐 내근 전환</strong></li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">공청회 원칙</div>
-            질병·체력 사유로 구급차를 내리면서 동일 체력 요건이 필요한 진압·구조 부서로 회피 이동하는 사례는 제한
-          </div>
-        </article>
-
-        <!-- 구급 03 -->
-        <article class="agenda-card full-span" data-category="ems" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">구급 03</span>
-              <span class="badge badge-outlined-tertiary">30년 근속 기준 순환 모델</span>
-            </div>
-            <h3 class="card-title">생애주기 기반 구급대원 기본 보직경로 설계</h3>
-          </div>
-          <div class="model-grid">
-            <div class="model-item">
-              <div class="model-head">
-                <span class="model-name">1안 · 장기 순환형</span>
-                <span class="badge badge-outlined-tertiary">검토안</span>
-              </div>
-              <div class="model-ratio">구급 18년 · 타 직무 12년</div>
-              <div class="model-desc">10년 이상 장기 탑승 후 3~4년 타 보직 → 구급 복귀 후 50대 이후 최종 전환</div>
-            </div>
-            <div class="model-item recommended">
-              <div class="model-head">
-                <span class="model-name">2안 · 단기 반복형</span>
-                <span class="badge badge-solid-pastel">현장 선호</span>
-              </div>
-              <div class="model-ratio">구급 16년 · 타 직무 14년</div>
-              <div class="model-desc">5~8년 구급 → 2~3년 타 보직 → 구급 복귀 등 짧은 주기로 반복 순환</div>
-            </div>
-            <div class="model-item recommended">
-              <div class="model-head">
-                <span class="model-name">3안 · 보직별 차등형</span>
-                <span class="badge badge-solid-primary">현장 선호</span>
-              </div>
-              <div class="model-ratio">구급 16년 · 타 직무 14년</div>
-              <div class="model-desc">5년 필수 후 <strong>외근(진압·구조·상황실)은 2~3년 안식년 후 복귀</strong>, <strong>내근은 승진 주기까지 장기 보장</strong></div>
-            </div>
-          </div>
-          <div class="coord-box">
-            <div class="coord-label">공청회 수렴 및 역량 개발</div>
-            현장 선호도가 높은 <strong>짧은 주기 순환(2안·3안)</strong>을 중심으로 설문 확정 · 5년 경과 후 타 보직 희망자는 <strong>행정업무 부가 금지 지침 탄력 해제</strong>
-          </div>
-        </article>
-
-        <!-- 구급 04 -->
-        <article class="agenda-card full-span" data-category="ems" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">구급 04</span>
-              <span class="badge badge-outlined-tertiary">공채 유자격자 적용 기준</span>
-            </div>
-            <h3 class="card-title">보직관리 적용 대상 범위 (공채 출신 구급자격자 차등 관리)</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>현황 및 수급:</strong> 공채 유자격자 37명 중 21명 현장 근무 중 · 신규 채용 시 구급 경채 비율 지속 확대(2026년 38% → 2027년 40% 이상)</li>
-            <li><strong>차등 적용:</strong> 공채 입직 시 <strong>구급 경력 호봉을 인정받은 인원은 보직관리 대상에 포함</strong>하고, 호봉 인정 없이 가점만 받았거나 인력 부족으로 일시 탑승한 인원은 신규 인력 충원 시 <strong>우선 전환 배려</strong></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Section 4: Agenda III - 2027.1 HR System Input Guide -->
-    <section class="section-block" data-section="sysguide" aria-labelledby="sec-sysguide">
-      <div class="section-header">
-        <h2 id="sec-sysguide" class="section-title">4. [안건 Ⅲ] '27년 1월 정기인사 인사관리시스템 입력 안내</h2>
-        <span class="badge badge-accent">시범운영: '26. 12. 1.(화) ~ 12. 6.(일) 12:00 (소방위 이하)</span>
-      </div>
-
-      <div class="alert-banner" role="note">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--info)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="12" y1="16" x2="12" y2="12"></line>
-          <line x1="12" y1="8" x2="12.01" y2="8"></line>
-        </svg>
-        <div>
-          <strong>시범운영 및 향후 일정:</strong> <strong>12. 1.(화) ~ 12. 6.(일) 12:00</strong>까지 소방위 이하 전 직원(소방경 신청 불가) 대상으로 시범운영을 실시하며, 오류사항 보완 후 <strong>12. 7.(월)부터 정식 신청기간</strong>을 운영합니다. (문의: 소방인사팀 5510·5552·5562 / 오류 취합 온메일 매일 16:00 제출)
-        </div>
-      </div>
-
-      <!-- 6-Step Input Procedure -->
-      <div class="step-grid" aria-label="인사관리시스템 6단계 입력 절차">
-        <div class="step-card">
-          <span class="step-num">1</span>
-          <div class="step-title">개인 e-사람 확인</div>
-          <div class="step-desc">본인 생년월일 및 가족사항 오기 여부 확인·수정</div>
-        </div>
-        <div class="step-card">
-          <span class="step-num">2</span>
-          <div class="step-title">가족사항 탭 입력</div>
-          <div class="step-desc">가족 생년월일 및 충남소속 소방가족 여부 등록</div>
-        </div>
-        <div class="step-card">
-          <span class="step-num">3</span>
-          <div class="step-title">임용일 탭 확인</div>
-          <div class="step-desc">본인 임용정보 및 휴직 전·후 기간 합산 확인</div>
-        </div>
-        <div class="step-card">
-          <span class="step-num">4</span>
-          <div class="step-title">전보신청 탭 제출</div>
-          <div class="step-desc">희망관서(최대 3개) 및 잔류희망 여부 선택</div>
-        </div>
-        <div class="step-card">
-          <span class="step-num">5</span>
-          <div class="step-title">참고사항·주소 입력</div>
-          <div class="step-desc">추가 희망관서, 개인사정 및 실거주 주소 수기 입력</div>
-        </div>
-        <div class="step-card">
-          <span class="step-num">6</span>
-          <div class="step-title">예상점수 탭 확인</div>
-          <div class="step-desc">매일 00:05 자동 계산되는 본인 전보점수 확인</div>
-        </div>
-      </div>
-
-      <div class="cards-grid">
-        <!-- 입력안내 01 -->
-        <article class="agenda-card" data-category="sysguide" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">입력 안내 01</span>
-              <span class="badge badge-outlined-tertiary">주요 확인·개선사항</span>
-            </div>
-            <h3 class="card-title">전보신청 핵심 점검 및 시스템 개선 기능</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>현 관서 잔류희망 탭:</strong> 전보신청 탭 하단에서 <strong>"예" 선택 시 인사 대상자 제외</strong> (승진·문책·장기근무자 등은 예외). 현재 제1희망관서 근무 중인 경우 "아니오" 선택 시에도 대상자에서 제외됨</li>
-            <li><strong>휴직 기간 자동 산입:</strong> 휴직 전·후 근무기간이 정상 합산 반영되는지 임용일 탭에서 확인</li>
-            <li><strong>참고사항란 및 실거주 주소:</strong> 시스템 자동 배치는 3희망지 내에서 이루어지며, 정원 초과 시 참고사항란(추가 희망관서·개인사정) 및 하단 <strong>실거주 주소(00도 00시·군)</strong>를 인사 참고자료로 활용</li>
-            <li><strong>예상점수 확인 탭:</strong> 전보신청 탭 좌측에 개설되며 매일 00:05 기준 자동 산출 (관서별 전보가능 점수는 12월 말 사전예고 시 공개 예정)</li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">휴직 복직자 신청 불가 시 대처 방법</div>
-            일부 PC에서 업데이트 이전 캐시 정보를 불러와 신청이 안 될 경우, 인사관리시스템 로그인 후 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>을 눌러 화면을 강제 초기화하시기 바랍니다.
-          </div>
-        </article>
-
-        <!-- 입력안내 02 -->
-        <article class="agenda-card" data-category="sysguide" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">입력 안내 02</span>
-              <span class="badge badge-outlined-tertiary">유형별 신청 방법</span>
-            </div>
-            <h3 class="card-title">희망 유형별 잔류희망·희망관서 입력 기준</h3>
-          </div>
-
-          <div class="case-grid">
-            <div class="case-item">
-              <div class="case-title">① 현 관서 잔류만 희망</div>
-              <div>잔류희망 <strong>"예"</strong> 선택 후 2·3 희망지 미입력</div>
-            </div>
-            <div class="case-item">
-              <div class="case-title">② 1희망지 불가 시 현 관서 잔류</div>
-              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1희망지만 입력 (2·3 미입력)</div>
-            </div>
-            <div class="case-item">
-              <div class="case-title">③ 2희망지까지 전보 희망</div>
-              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1·2 희망지만 입력</div>
-            </div>
-            <div class="case-item">
-              <div class="case-title">④ 3희망지까지 전보 희망</div>
-              <div>잔류희망 <strong>"아니오"</strong> 선택 후 1·2·3 희망지 모두 입력</div>
-            </div>
-          </div>
-
-          <div class="coord-box">
-            <div class="coord-label">필수 유의사항 (전보점수 초기화 및 잔류 원칙)</div>
-            제1희망관서뿐만 아니라 <strong>제2·제3희망관서로 전보 발령되는 경우에도 전보점수가 0점으로 초기화</strong>됩니다. 또한 희망 전보 대상자가 3희망지까지 모두 전보가 불가할 경우에는 <strong>현 관서 잔류를 원칙</strong>으로 합니다.
-          </div>
-        </article>
-
-        <!-- 입력안내 03 -->
-        <article class="agenda-card" data-category="sysguide" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">입력 안내 03</span>
-              <span class="badge badge-outlined-tertiary">접속 경로 · 메뉴 조작법</span>
-            </div>
-            <h3 class="card-title">시스템 접속 경로 및 메뉴별 세부 조작 방법</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>접속 경로:</strong> 소방행정업무지원 시스템 로그인 → 우측 <strong>「소방관련사이트」</strong> 메뉴 → <strong>「소방공무원인사배치」</strong> 클릭 (비밀번호 분실 시 관서 관리자에게 초기화 요청)</li>
-            <li><strong>가족사항 추가·삭제 원칙:</strong> 가족의 신규 추가·삭제는 <strong>e-사람에서 먼저 변경 후 시스템 '연계'</strong>로 불러와야 반영됩니다. 시스템 내에서는 생년월일 수정, <strong>「소방공무원 가족」</strong> 체크 및 성명 검색 등록, 증빙첨부만 가능하며 관리자 승인 후 적용됩니다.</li>
-            <li><strong>신청 화면 주요 기능:</strong>
-              <br />· <strong>[관서별 신청현황]:</strong> 우측 상단 버튼 클릭 시 관서별 현재 지원 현황 그래프 조회 가능
-              <br />· <strong>선택사항 입력:</strong> 희망근무형태 선택, 고충신청 토글, 참고사항(1,024자 이내), <strong>실거주 주소(300자 이내 — 관리자 참고용이며 출퇴근거리·점수 계산에는 미반영)</strong>
-            </li>
-          </ul>
-          <div class="coord-box">
-            <div class="coord-label">제출 후 수정 및 철회</div>
-            <strong>[신청하기]</strong> 제출 후에도 신청 마감일시까지는 전보신청 탭에서 <strong>수정하거나 [철회하기]</strong>가 가능합니다.
-          </div>
-        </article>
-
-        <!-- 입력안내 04 -->
-        <article class="agenda-card" data-category="sysguide" data-tags="all">
-          <div>
-            <div class="card-badges">
-              <span class="badge badge-solid-primary">입력 안내 04</span>
-              <span class="badge badge-outlined-tertiary">우선순위 점수 산출식</span>
-            </div>
-            <h3 class="card-title">인사배치 우선순위(전보점수) 산출 기준</h3>
-          </div>
-          <ul class="detail-list">
-            <li><strong>기본 산출식:</strong> <strong>(근무거리 × 거리가중치) + (현 관서 근무개월 × 100%)</strong><br />※ 근무거리는 연고지와 현 근무지 간 거리 기준</li>
-            <li><strong>거리 구간별 가중치:</strong> 초장거리(80km 이상) <strong>35%</strong> · 장거리(60~80km 미만) <strong>36%</strong> · 중거리(40~60km 미만) <strong>39%</strong> · 단거리(40km 미만) <strong>41%</strong></li>
-          </ul>
-
-          <div class="calc-box" aria-label="기본 전보점수 모의 계산기">
-            <div class="calc-row">
-              <div class="calc-field">
-                <label for="calc-dist">연고지~근무지 거리(km)</label>
-                <input type="number" id="calc-dist" class="calc-input" value="80" min="0" max="300" step="5" />
-              </div>
-              <div class="calc-field">
-                <label for="calc-months">현 관서 근무개월</label>
-                <input type="number" id="calc-months" class="calc-input" value="12" min="0" max="120" step="1" />
-              </div>
-              <div class="calc-result">
-                <span id="calc-weight-label">가중치 35%</span>
-                <span class="score-num" id="calc-output">40.00점</span>
-              </div>
-            </div>
-            <table class="mini-table" aria-label="주요 거리·근무기간별 동점 수준 비교표">
-              <thead>
-                <tr>
-                  <th>구분</th>
-                  <th>80km · 1년</th>
-                  <th>60km · 1년6월</th>
-                  <th>40km · 2년</th>
-                  <th>20km · 2년6월</th>
-                  <th>5km · 3년</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th>기본점수</th>
-                  <td class="highlight-cell">40.00점</td>
-                  <td>39.60점</td>
-                  <td>39.60점</td>
-                  <td>38.20점</td>
-                  <td>38.05점</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </article>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <div class="footer-title">충남소방본부 인사제도 개편 공청회 요약보고서</div>
-        <div>근거: 충남소방본부 공청회 자료집(2026. 11.), 1·2차 공청회 생중계, '27년 1월 정기인사 입력 안내 및 시스템 사용자교육 자료 · 최종 내용은 본부 공식 시달 문서 기준</div>
-      </div>
-      <div style="text-align: right;">
-        <div style="color: #E6E8EA; font-weight: 700; margin-bottom: 2px;">작성자: 계룡소방서 현장대응단 소방장 이현준</div>
-        <div>Updated: 2026. 12. 02.</div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scroll to Top Button -->
-  <button type="button" class="top-btn" id="scroll-top" aria-label="최상단으로 이동">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <line x1="12" y1="19" x2="12" y2="5"></line>
-      <polyline points="5 12 12 5 19 12"></polyline>
-    </svg>
-  </button>
 
   <script>
-    (function () {
-      const contrastBtn = document.getElementById('toggle-contrast');
-      const contrastLabel = document.getElementById('contrast-label');
-      contrastBtn.addEventListener('click', () => {
-        const isHigh = document.body.classList.toggle('high-contrast');
-        contrastBtn.setAttribute('aria-pressed', String(isHigh));
-        contrastLabel.textContent = isHigh ? '일반 화면 모드' : '선명한 화면 모드';
-      });
-
-      const tabBtns = document.querySelectorAll('.tab-btn');
-      const sections = document.querySelectorAll('[data-section]');
-      let activeTab = 'all';
-
-      function updateTabs() {
-        tabBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.tab === activeTab));
-        sections.forEach(sec => {
-          sec.style.display = (activeTab === 'all' || sec.dataset.section === activeTab) ? '' : 'none';
-        });
-      }
-
-      tabBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          activeTab = btn.dataset.tab;
-          updateTabs();
-          filterCards();
-        });
-      });
-
-      const chips = document.querySelectorAll('.chip');
-      let activeChip = 'all';
-      chips.forEach(chip => {
-        chip.addEventListener('click', () => {
-          activeChip = chip.dataset.filter;
-          chips.forEach(c => c.classList.toggle('active', c === chip));
-          filterCards();
-        });
-      });
-
-      const searchInput = document.getElementById('keyword-search');
-      const clearBtn = document.getElementById('clear-search');
-      const cards = document.querySelectorAll('.agenda-card');
-      const emptyState = document.getElementById('empty-state');
-
-      function filterCards() {
-        const query = searchInput.value.trim().toLowerCase();
-        clearBtn.classList.toggle('visible', query.length > 0);
-        let visibleCount = 0;
-
-        cards.forEach(card => {
-          const cat = card.dataset.category;
-          const tags = (card.dataset.tags || '').split(' ');
-          const text = card.textContent.toLowerCase();
-
-          const matchesTab = activeTab === 'all' || activeTab === cat;
-          const matchesChip = cat !== 'reg' || activeChip === 'all' || tags.includes(activeChip);
-          const matchesQuery = !query || text.includes(query);
-
-          const isVisible = matchesTab && matchesChip && matchesQuery;
-          card.style.display = isVisible ? 'flex' : 'none';
-          if (isVisible) visibleCount++;
-        });
-
-        const overviewSec = document.querySelector('[data-section="overview"]');
-        if (overviewSec && (activeTab === 'all' || activeTab === 'overview')) {
-          if (query) {
-            const ovMatch = overviewSec.textContent.toLowerCase().includes(query);
-            overviewSec.style.display = ovMatch ? '' : 'none';
-            if (ovMatch) visibleCount++;
-          } else {
-            overviewSec.style.display = '';
-            if (activeTab === 'overview') visibleCount++;
-          }
-        }
-
-        emptyState.classList.toggle('visible', visibleCount === 0);
-      }
-
-      searchInput.addEventListener('input', filterCards);
-      clearBtn.addEventListener('click', () => {
-        searchInput.value = '';
-        filterCards();
-        searchInput.focus();
-      });
-
-      document.querySelectorAll('.accordion-trigger').forEach(trigger => {
-        trigger.addEventListener('click', () => {
-          const item = trigger.closest('.accordion-item');
-          const isOpen = item.classList.toggle('open');
-          trigger.setAttribute('aria-expanded', String(isOpen));
-        });
-      });
-
-      document.getElementById('scroll-top').addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-
-      // Score Calculator
-      const distInput = document.getElementById('calc-dist');
-      const monthsInput = document.getElementById('calc-months');
-      const weightLabel = document.getElementById('calc-weight-label');
-      const calcOutput = document.getElementById('calc-output');
-
-      function updateCalc() {
-        const d = Math.max(0, parseFloat(distInput.value) || 0);
-        const m = Math.max(0, parseFloat(monthsInput.value) || 0);
-        let w = 0.41;
-        if (d >= 80) w = 0.35;
-        else if (d >= 60) w = 0.36;
-        else if (d >= 40) w = 0.39;
-        const score = (d * w) + m;
-        weightLabel.textContent = '가중치 ' + Math.round(w * 100) + '%';
-        calcOutput.textContent = score.toFixed(2) + '점';
-      }
-
-      if (distInput && monthsInput) {
-        distInput.addEventListener('input', updateCalc);
-        monthsInput.addEventListener('input', updateCalc);
-      }
-    })();
+    function copySummary() {
+      const text = [
+        "[상황공유] 2026.12.29. 10:46경 예산군 고덕면 오추리 872-1 공장 폭발·화재",
+        "- 대상: 씨에스아이엠(확인 필요)",
+        "- 피해: 화상 2명 구조, 1명 연락 두절(조사 중)",
+        "- 대응: 대응 1단계 발령(일시적), 41명·차량 25대 투입, 25분 진화 완료"
+      ].join("\n");
+      navigator.clipboard.writeText(text)
+        .then(() => alert("요약 문구가 복사되었습니다."))
+        .catch(() => alert("복사에 실패했습니다. 수동으로 복사해 주세요."));
+    }
   </script>
 </body>
 </html>
