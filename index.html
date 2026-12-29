@@ -14,6 +14,8 @@
       --accent-soft: #fef2f2;
       --border: #e5e7eb;
       --primary: #1e3a8a;
+      --done: #15803d;
+      --done-soft: #f0fdf4;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -36,17 +38,18 @@
       margin-bottom: 16px;
     }
     .header {
-      border-top: 5px solid var(--accent);
+      border-top: 5px solid var(--done);
     }
     .badge {
       display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
+      background: var(--done-soft);
+      color: var(--done);
       font-weight: 700;
       font-size: 12px;
       padding: 4px 10px;
       border-radius: 999px;
       margin-bottom: 10px;
+      border: 1px solid #bbf7d0;
     }
     h1 {
       font-size: 22px;
@@ -79,6 +82,7 @@
       font-weight: 700;
     }
     .stat .value.danger { color: var(--accent); }
+    .stat .value.done { color: var(--done); }
     h2 {
       font-size: 16px;
       margin-bottom: 12px;
@@ -102,6 +106,14 @@
       color: var(--muted);
       font-weight: 600;
       background: #fafafa;
+    }
+    .injury-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .injury-list li {
+      padding: 3px 0;
     }
     .map-links {
       display: flex;
@@ -164,14 +176,14 @@
 <body>
   <div class="container">
     <section class="card header">
-      <span class="badge">상황보고 · 대응 1단계(일시적)</span>
+      <span class="badge">상황보고 · 화재완진(대응1단계 해제)</span>
       <h1>충남 예산군 고덕면 오추리 872-1 공장 폭발·화재</h1>
-      <p class="meta">기준일시: 2026.12.29. 현행 반영 | 대상(확인 중): 씨에스아이엠 | 톨루엔 드럼통 소분작업 중 폭발</p>
+      <p class="meta">기준일시: 2026.12.29. 11:41 완진 보고 기준 | 대상(확인 중): 씨에스아이엠 | 톨루엔 드럼통 소분작업 중 폭발</p>
 
       <div class="grid">
         <div class="stat">
-          <div class="label">발생일시</div>
-          <div class="value">2026.12.29. 10:46</div>
+          <div class="label">발생 / 완진 시각</div>
+          <div class="value done">10:46 → 11:41 완진</div>
         </div>
         <div class="stat">
           <div class="label">인명피해</div>
@@ -182,8 +194,8 @@
           <div class="value">41명 / 25대</div>
         </div>
         <div class="stat">
-          <div class="label">진화 소요</div>
-          <div class="value">약 25분(완료)</div>
+          <div class="label">대응단계</div>
+          <div class="value done">대응 1단계 해제</div>
         </div>
       </div>
 
@@ -200,6 +212,10 @@
           <tr>
             <th>발생일시</th>
             <td>2026.12.29. 10:46경</td>
+          </tr>
+          <tr>
+            <th>완진·해제</th>
+            <td><strong>2026.12.29. 11:41 화재완진 보고 (대응 1단계 해제)</strong></td>
           </tr>
           <tr>
             <th>발생장소</th>
@@ -220,12 +236,18 @@
             <td>톨루엔 드럼통 소분작업 중 폭발 추정 (상세 발화·폭발 메커니즘 조사 중)</td>
           </tr>
           <tr>
-            <th>인명피해</th>
-            <td>사망(소사) 1명, 전신화상 2명 (추가 피해 여부 확인 중)</td>
+            <th>인명피해 및<br>이송현황</th>
+            <td>
+              <ul class="injury-list">
+                <li><strong>사망(소사) 1명</strong></li>
+                <li><strong>전신화상 1명:</strong> 47세 남성 (대전화병원 이송 중)</li>
+                <li><strong>전신화상 1명:</strong> 56세 남성 (베스티안 이송 중)</li>
+              </ul>
+            </td>
           </tr>
           <tr>
-            <th>대응현황</th>
-            <td>한때 대응 1단계 발령 / 인원 41명·소방차 25대 투입 / 25분 만에 진화 완료</td>
+            <th>동원현황</th>
+            <td>인원 41명, 소방차 25대 투입</td>
           </tr>
           <tr>
             <th>원인·피해</th>
@@ -240,18 +262,18 @@
       <ul class="source-list">
         <li>
           <a href="https://ichannela.com/news/detail/000000566577.do" target="_blank" rel="noopener noreferrer">채널A 뉴스 — [속보]예산 화학공장 폭발·화재…1명 연락 두절·2명 부상</a>
-          <div class="meta">2026.12.29. 11:30 보도 (초기 보도, 인명피해 현행 갱신 반영)</div>
+          <div class="meta">2026.12.29. 11:30 보도 (초기 보도, 현행 확인사항 반영 완료)</div>
         </li>
         <li>
           <a href="https://www.news1.kr/local/daejeon-chungnam/6401471" target="_blank" rel="noopener noreferrer">뉴스1 — 예산 화학공장서 폭발·화재…2명 화상·1명 연락두절(2보)</a>
-          <div class="meta">2026.12.29. 11:18 보도 (초기 보도, 인명피해 현행 갱신 반영)</div>
+          <div class="meta">2026.12.29. 11:18 보도 (초기 보도, 현행 확인사항 반영 완료)</div>
         </li>
         <li>
           <a href="https://www.nocutnews.co.kr/news/6628372?utm_source=naver&utm_medium=article&utm_campaign=20261229112614" target="_blank" rel="noopener noreferrer">노컷뉴스 — 관련 보도 원문 링크</a>
           <div class="meta">접근 제한으로 본문 미확인 (원문 링크만 수록)</div>
         </li>
       </ul>
-      <p class="note">※ 본 페이지는 현장 확인 사항 및 언론 보도를 바탕으로 정리되었으며, 초기 보도(연락 두절 1명)는 현행 확인(사망·소사 1명, 전신화상 2명) 기준으로 갱신되었습니다.</p>
+      <p class="note">※ 본 페이지는 현장 확인 사항 및 언론 보도를 바탕으로 정리되었으며, 11:41 화재완진(대응1단계 해제) 및 이송 현황이 최신 반영되었습니다.</p>
     </section>
   </div>
 
@@ -261,7 +283,9 @@
         "[상황공유] 2026.12.29. 10:46경 예산군 고덕면 오추리 872-1 공장 폭발·화재",
         "- 대상: 씨에스아이엠(확인 필요) / 톨루엔 드럼통 소분작업 중 폭발",
         "- 피해: 사망(소사) 1명, 전신화상 2명",
-        "- 대응: 대응 1단계 발령(일시적), 41명·차량 25대 투입, 25분 진화 완료"
+        "  · 47세 남성(전신화상) 대전화병원 이송 중",
+        "  · 56세 남성(전신화상) 베스티안 이송 중",
+        "- 조치: 11:41 화재완진 보고 (대응 1단계 해제) / 인원 41명·차량 25대 투입"
       ].join("\n");
       navigator.clipboard.writeText(text)
         .then(() => alert("요약 문구가 복사되었습니다."))
