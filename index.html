@@ -221,31 +221,12 @@
       overflow: hidden;
       background: var(--bg-canvas);
     }
-    .carousel-stage { position: relative; width: 100%; background: var(--gray-100); }
-    .carousel-stage img { display: block; width: 100%; height: 460px; object-fit: cover; }
-    .carousel-controls {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 12px;
-      pointer-events: none;
+    .photo-figure img {
+      display: block;
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
     }
-    .carousel-nav-btn {
-      pointer-events: auto;
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-small);
-      border: 1px solid var(--border-default);
-      background: rgba(255, 255, 255, 0.92);
-      color: var(--fg-1);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-    .carousel-nav-btn:hover { background: var(--bg-canvas); border-color: var(--primary-50); }
     .photo-caption {
       padding: 12px 16px;
       font-size: 13px;
@@ -256,38 +237,7 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
-    }
-    .carousel-toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .carousel-toggle {
-      height: 32px;
-      padding: 0 10px;
-      border-radius: var(--radius-xsmall);
-      border: 1px solid var(--border-default);
-      background: var(--bg-canvas);
-      color: var(--fg-1);
-      font-family: var(--font-sans);
-      font-size: 12px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      cursor: pointer;
-    }
-    .carousel-dots { display: inline-flex; align-items: center; gap: 6px; }
-    .carousel-dot {
-      width: 10px;
-      height: 10px;
-      padding: 0;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--gray-50);
-      background: var(--bg-canvas);
-      cursor: pointer;
-    }
-    .carousel-dot[aria-selected="true"] {
-      width: 22px;
-      background: var(--primary-50);
-      border-color: var(--primary-50);
+      gap: 8px;
     }
 
     .video-meta { margin-top: 10px; font-size: 13px; color: var(--fg-3); }
@@ -420,7 +370,6 @@
 
     @media (max-width: 768px) {
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
-      .carousel-stage img { height: 280px; }
       .notice-list li { flex-direction: column; align-items: flex-start; gap: 6px; }
       .data-table th { width: 110px; }
       .btn { min-height: 44px; }
@@ -434,7 +383,7 @@
     }
     @media print {
       body { background: #FFFFFF; }
-      .action-row, .map-links, .carousel-controls, .carousel-toolbar, .toast, footer { display: none; }
+      .action-row, .map-links, .toast, footer { display: none; }
       .card, .metric-card, .photo-figure { box-shadow: none; break-inside: avoid; }
     }
   </style>
@@ -499,35 +448,11 @@
         </div>
       </section>
 
-      <figure class="photo-figure" aria-label="현장 사진 로테이션">
-        <div class="carousel-stage">
-          <img id="carouselImage" src="https://img1.newsis.com/2026/12/29/NISI20261229_0002334771_web.jpg?rnd=20261229114549" alt="충남 예산군 고덕면 화학물질 제조 공장 화재 현장 전경 및 연기 발생 모습 (1/3)" />
-          <div class="carousel-controls">
-            <button type="button" class="carousel-nav-btn" onclick="prevSlide()" aria-label="이전 사진">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg>
-            </button>
-            <button type="button" class="carousel-nav-btn" onclick="nextSlide()" aria-label="다음 사진">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
+      <figure class="photo-figure" aria-label="현장 사진">
+        <img src="https://img1.newsis.com/2026/12/29/NISI20261229_0002334771_web.jpg?rnd=20261229114549" alt="충남 예산군 고덕면 화학물질 제조 공장 화재 현장 전경 및 연기 발생 모습" />
         <figcaption class="photo-caption">
-          <span id="carouselCaption">현장 사진 1/3: 뉴시스 보도 이미지 (5초 자동 전환)</span>
-          <div class="carousel-toolbar">
-            <button type="button" id="pauseBtn" class="carousel-toggle" onclick="toggleAutoplay()" aria-pressed="false">
-              <span id="pauseIcon" aria-hidden="true">||</span>
-              <span id="pauseLabel">일시정지</span>
-            </button>
-            <div class="carousel-dots" role="tablist" aria-label="사진 선택">
-              <button type="button" class="carousel-dot" role="tab" aria-selected="true" aria-label="사진 1" onclick="goToSlide(0)"></button>
-              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="사진 2" onclick="goToSlide(1)"></button>
-              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="사진 3" onclick="goToSlide(2)"></button>
-            </div>
-          </div>
+          <span>현장 사진: 뉴시스 보도 이미지 (NISI20261229_0002334771_web.jpg)</span>
+          <span>2026.12.29.</span>
         </figcaption>
       </figure>
 
@@ -676,84 +601,6 @@
   </div>
 
   <script>
-    const SLIDES = [
-      {
-        src: "https://img1.newsis.com/2026/12/29/NISI20261229_0002334771_web.jpg?rnd=20261229114549",
-        alt: "충남 예산군 고덕면 화학물질 제조 공장 화재 현장 전경 및 연기 발생 모습 (1/3)",
-        caption: "현장 사진 1/3: 뉴시스 보도 이미지 (5초 자동 전환)"
-      },
-      {
-        src: "https://postfiles.pstatic.net/MjAyNjEyMjlfNDQg/MDAxNzk4NTEzNDMyODAw.RppMJqqkCVXYsIhIRVpG2eMxpoht9hxPLRyHbEjOVSQg.ELWCGAzjSaesApqCle6xVeNmZ3k53cgxdV-e6aALVRog.JPEG/output%EF%BC%BF3556556660.jpg?type=w966",
-        alt: "예산군 고덕면 공장 화재 추가 현장 사진 (2/3)",
-        caption: "현장 사진 2/3: 추가 현장 이미지 (5초 자동 전환)"
-      },
-      {
-        src: "https://postfiles.pstatic.net/MjAyNjEyMjlfMjY1/MDAxNzk4NTEzNTc3OTYw.7zIILKlhjeZe44Ncqz4pC_3CntY-ZRyxX_l28xomsusg.k7U50yh8qLhUG3PLK-JP0oD-wQDbWTvoRjUgXZ1c2Rgg.JPEG/IMG%EF%BC%BF4088.JPG?type=w966",
-        alt: "예산군 고덕면 공장 화재 추가 현장 사진 (3/3)",
-        caption: "현장 사진 3/3: 추가 현장 이미지 (5초 자동 전환)"
-      }
-    ];
-
-    const ROTATION_MS = 5000;
-    let currentSlide = 0;
-    let isPaused = false;
-    let timerId = null;
-
-    function renderSlide() {
-      const item = SLIDES[currentSlide];
-      const img = document.getElementById("carouselImage");
-      const caption = document.getElementById("carouselCaption");
-      const dots = document.querySelectorAll(".carousel-dot");
-      img.src = item.src;
-      img.alt = item.alt;
-      caption.textContent = item.caption;
-      dots.forEach((dot, idx) => dot.setAttribute("aria-selected", String(idx === currentSlide)));
-    }
-
-    function nextSlide() {
-      currentSlide = (currentSlide + 1) % SLIDES.length;
-      renderSlide();
-      restartTimer();
-    }
-
-    function prevSlide() {
-      currentSlide = (currentSlide - 1 + SLIDES.length) % SLIDES.length;
-      renderSlide();
-      restartTimer();
-    }
-
-    function goToSlide(index) {
-      currentSlide = index;
-      renderSlide();
-      restartTimer();
-    }
-
-    function toggleAutoplay() {
-      isPaused = !isPaused;
-      const btn = document.getElementById("pauseBtn");
-      const icon = document.getElementById("pauseIcon");
-      const label = document.getElementById("pauseLabel");
-      btn.setAttribute("aria-pressed", String(isPaused));
-      icon.textContent = isPaused ? "▶" : "||";
-      label.textContent = isPaused ? "재생" : "일시정지";
-      if (isPaused) {
-        clearInterval(timerId);
-        timerId = null;
-      } else {
-        restartTimer();
-      }
-    }
-
-    function restartTimer() {
-      if (timerId) clearInterval(timerId);
-      if (!isPaused) {
-        timerId = setInterval(() => {
-          currentSlide = (currentSlide + 1) % SLIDES.length;
-          renderSlide();
-        }, ROTATION_MS);
-      }
-    }
-
     function copySummary() {
       const text = [
         "[상황공유] 2026.12.29. 10:46경 예산군 고덕면 오추리 872-1 공장 폭발·화재",
@@ -773,9 +620,6 @@
       toast.classList.add("is-visible");
       setTimeout(() => toast.classList.remove("is-visible"), 2400);
     }
-
-    renderSlide();
-    restartTimer();
   </script>
 </body>
 </html>
