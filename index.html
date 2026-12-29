@@ -60,6 +60,26 @@
       color: var(--muted);
       font-size: 13px;
     }
+    .photo-box {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #f9fafb;
+    }
+    .photo-box img {
+      display: block;
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+    }
+    .photo-caption {
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
@@ -179,6 +199,11 @@
       <span class="badge">상황보고 · 화재완진(대응1단계 해제)</span>
       <h1>충남 예산군 고덕면 오추리 872-1 공장 폭발·화재</h1>
       <p class="meta">기준일시: 2026.12.29. 11:41 완진 보고 기준 | 대상(확인 중): 씨에스아이엠 | 톨루엔 드럼통 소분작업 중 폭발</p>
+
+      <figure class="photo-box">
+        <img src="https://img1.newsis.com/2026/12/29/NISI20261229_0002334771_web.jpg?rnd=20261229114549" alt="충남 예산군 고덕면 화학물질 제조 공장 화재 현장 전경 및 연기 발생 모습" />
+        <figcaption class="photo-caption">현장 사진 출처: 뉴시스 (<code>NISI20261229_0002334771_web.jpg</code>)</figcaption>
+      </figure>
 
       <div class="grid">
         <div class="stat">
