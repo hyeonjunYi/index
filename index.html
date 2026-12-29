@@ -4,136 +4,343 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>예산군 고덕면 오추리 공장 화재 상황보고</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
   <style>
     :root {
-      --bg: #f4f6f9;
-      --surface: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --accent: #b91c1c;
-      --accent-soft: #fef2f2;
-      --border: #e5e7eb;
-      --primary: #1e3a8a;
-      --done: #15803d;
-      --done-soft: #f0fdf4;
+      /* Gray scale (13 steps) */
+      --gray-5: #FAFAFA;
+      --gray-10: #F4F5F6;
+      --gray-20: #E6E8EA;
+      --gray-30: #CDD1D5;
+      --gray-40: #B1B8BE;
+      --gray-50: #8A949E;
+      --gray-60: #6D7882;
+      --gray-70: #58616A;
+      --gray-80: #464C53;
+      --gray-90: #33363D;
+      --gray-95: #1E2124;
+      --gray-100: #131416;
+
+      /* Primary — Government blue */
+      --primary-10: #ECF2FE;
+      --primary-20: #D8E5FD;
+      --primary-50: #256EF4;
+      --primary-60: #0B50D0;
+      --primary-70: #063A74;
+
+      /* Secondary — Deep desaturated navy */
+      --secondary-10: #EEF2F7;
+      --secondary-70: #052B57;
+
+      /* Semantic / status */
+      --info: #0B78CB;
+      --success: #1F7A47;
+      --warning: #C26900;
+      --danger: #D6322F;
+      --accent-10: #FCE9E9;
+      --accent-60: #C72B2B;
+
+      /* Foreground & surface */
+      --fg-1: var(--gray-100);
+      --fg-2: var(--gray-80);
+      --fg-3: var(--gray-60);
+      --fg-4: var(--gray-50);
+      --fg-on-primary: #FFFFFF;
+      --fg-link: var(--primary-60);
+      --bg-canvas: #FFFFFF;
+      --bg-subtle: var(--gray-10);
+      --bg-muted: var(--secondary-10);
+      --bg-inverse: var(--gray-100);
+      --border-default: var(--gray-30);
+      --border-strong: var(--gray-50);
+      --border-focus: var(--primary-50);
+
+      /* Rounded (max 12px) */
+      --radius-xsmall: 4px;
+      --radius-small: 6px;
+      --radius-medium: 8px;
+      --radius-large: 10px;
+      --radius-xlarge: 12px;
+      --radius-pill: 999px;
+
+      /* Elevation */
+      --shadow-1: 0 1px 2px rgba(19, 20, 22, 0.06), 0 1px 1px rgba(19, 20, 22, 0.04);
+      --shadow-2: 0 2px 6px rgba(19, 20, 22, 0.08), 0 1px 2px rgba(19, 20, 22, 0.04);
+
+      /* Typography */
+      --font-sans: "Pretendard GOV", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      font-family: var(--font-sans);
+      background: var(--bg-subtle);
+      color: var(--fg-1);
+      font-size: 17px;
       line-height: 1.55;
-      padding: 20px 14px 40px;
+      letter-spacing: 0;
+      -webkit-font-smoothing: antialiased;
     }
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-      margin-bottom: 16px;
-    }
-    .header {
-      border-top: 5px solid var(--done);
-    }
-    .badge {
-      display: inline-block;
-      background: var(--done-soft);
-      color: var(--done);
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: var(--primary-50);
+      color: var(--fg-on-primary);
+      padding: 8px 16px;
+      font-size: 15px;
       font-weight: 700;
-      font-size: 12px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      border: 1px solid #bbf7d0;
+      text-decoration: none;
     }
-    h1 {
-      font-size: 22px;
-      line-height: 1.35;
+    .skip-link:focus {
+      left: 8px;
+      top: 8px;
+      outline: 2px solid var(--border-focus);
+      outline-offset: 2px;
+    }
+
+    /* Accessible Focus State */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--border-focus);
+      outline-offset: 2px;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero / Page Header */
+    .page-header {
+      background: var(--bg-canvas);
+      border-bottom: 1px solid var(--border-default);
+      padding: 24px 0;
+    }
+    .header-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: var(--radius-xsmall);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.3;
+      border: 1px solid var(--success);
+      color: var(--success);
+      background: #EEF7F2;
+    }
+    .badge-danger {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--radius-xsmall);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-60);
+      background: var(--accent-10);
+      border: 1px solid #F19A9A;
+    }
+    .badge-primary {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--radius-xsmall);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-60);
+      background: var(--bg-canvas);
+      border: 1px solid var(--primary-50);
+    }
+    .header-timestamp {
+      font-size: 13px;
+      color: var(--fg-3);
+      font-variant-numeric: tabular-nums;
+    }
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--fg-1);
       margin-bottom: 6px;
     }
-    .meta {
-      color: var(--muted);
+    .page-subtitle {
+      font-size: 15px;
+      color: var(--fg-2);
+    }
+
+    /* Main Content */
+    main {
+      padding: 32px 0 48px;
+    }
+
+    /* Card (Standard flat border, no left border accent) */
+    .card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-large);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .card-elevated {
+      box-shadow: var(--shadow-1);
+    }
+
+    /* Section Headings (H2 only in main content) */
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--fg-1);
+      margin-bottom: 16px;
+    }
+
+    /* Summary Metrics Grid */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .metric-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-medium);
+      padding: 16px;
+    }
+    .metric-label {
       font-size: 13px;
+      color: var(--fg-3);
+      margin-bottom: 6px;
     }
-    .photo-box {
-      margin-top: 16px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
+    .metric-value {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--fg-1);
+      font-variant-numeric: tabular-nums;
+    }
+    .metric-value.is-danger {
+      color: var(--danger);
+    }
+    .metric-value.is-success {
+      color: var(--success);
+    }
+
+    /* Photo Figure */
+    .photo-figure {
+      margin: 0 0 24px;
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-large);
       overflow: hidden;
-      background: #f9fafb;
+      background: var(--bg-canvas);
     }
-    .photo-box img {
+    .photo-figure img {
       display: block;
       width: 100%;
       max-height: 460px;
       object-fit: cover;
     }
     .photo-caption {
-      padding: 10px 14px;
-      font-size: 12.5px;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      background: #fff;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--fg-3);
+      border-top: 1px solid var(--gray-20);
+      background: var(--gray-5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
+
+    /* Action Buttons */
+    .action-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 16px;
     }
-    .stat {
-      background: #f9fafb;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px;
-    }
-    .stat .label {
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    .stat .value {
-      font-size: 16px;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 40px;
+      padding: 0 16px;
+      font-family: var(--font-sans);
+      font-size: 15px;
       font-weight: 700;
+      border-radius: var(--radius-small);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 150ms ease-out, border-color 150ms ease-out;
     }
-    .stat .value.danger { color: var(--accent); }
-    .stat .value.done { color: var(--done); }
-    h2 {
-      font-size: 16px;
-      margin-bottom: 12px;
-      color: var(--primary);
-      border-left: 4px solid var(--primary);
-      padding-left: 10px;
+    .btn-primary {
+      background: var(--primary-50);
+      color: var(--fg-on-primary);
+      border: 1px solid var(--primary-50);
     }
-    table {
+    .btn-primary:hover {
+      background: var(--primary-60);
+      border-color: var(--primary-60);
+    }
+    .btn-primary:active {
+      background: var(--primary-70);
+      border-color: var(--primary-70);
+    }
+    .btn-tertiary {
+      background: var(--bg-canvas);
+      color: var(--fg-1);
+      border: 1px solid var(--border-default);
+    }
+    .btn-tertiary:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border-strong);
+    }
+
+    /* Structured Table */
+    .data-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 14px;
+      border-top: 2px solid var(--secondary-70);
+      font-size: 15px;
     }
-    th, td {
-      border-bottom: 1px solid var(--border);
-      padding: 10px 8px;
+    .data-table th,
+    .data-table td {
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--gray-20);
       text-align: left;
       vertical-align: top;
+      line-height: 1.55;
     }
-    th {
-      width: 120px;
-      color: var(--muted);
-      font-weight: 600;
-      background: #fafafa;
+    .data-table th {
+      width: 140px;
+      background: var(--gray-5);
+      color: var(--fg-2);
+      font-weight: 700;
     }
-    .injury-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-    .injury-list li {
-      padding: 3px 0;
+    .data-table td {
+      color: var(--fg-1);
     }
     .map-links {
       display: flex;
@@ -141,165 +348,369 @@
       flex-wrap: wrap;
       margin-top: 8px;
     }
-    .btn {
-      display: inline-block;
-      padding: 7px 12px;
+    .btn-map {
+      height: 36px;
+      padding: 0 12px;
       font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--text);
-      cursor: pointer;
+      font-weight: 700;
+      border-radius: var(--radius-small);
     }
-    .btn:hover { background: #f3f4f6; }
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-    }
-    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
-    .source-list {
+
+    /* Injury List */
+    .injury-list {
       list-style: none;
-      font-size: 14px;
+      margin: 0;
+      padding: 0;
     }
-    .source-list li {
-      padding: 8px 0;
-      border-bottom: 1px dashed var(--border);
-    }
-    .source-list li:last-child { border-bottom: none; }
-    .source-list a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .source-list a:hover { text-decoration: underline; }
-    .note {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 8px;
-    }
-    .actions {
+    .injury-list li {
       display: flex;
-      gap: 8px;
+      align-items: center;
       flex-wrap: wrap;
-      margin-top: 12px;
+      gap: 8px;
+      padding: 4px 0;
+    }
+
+    /* Notice List (Sources) */
+    .notice-list {
+      list-style: none;
+      border-top: 2px solid var(--fg-1);
+    }
+    .notice-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 8px;
+      border-bottom: 1px solid var(--gray-20);
+    }
+    .notice-item-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .notice-link {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--fg-1);
+      text-decoration: none;
+    }
+    .notice-link:hover {
+      color: var(--fg-link);
+      text-decoration: underline;
+    }
+    .notice-date {
+      font-size: 13px;
+      color: var(--fg-3);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Infobox Note */
+    .infobox {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 18px;
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-large);
+      background: var(--bg-muted);
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--fg-2);
+    }
+    .infobox svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--info);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--gray-100);
+      color: var(--gray-30);
+      padding: 24px 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-muted {
+      color: var(--gray-50);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 16px);
+      background: var(--gray-100);
+      color: var(--fg-on-primary);
+      padding: 12px 20px;
+      border-radius: var(--radius-medium);
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease-out, transform 200ms ease-out;
+      z-index: 50;
+    }
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+    .toast-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: var(--primary-50);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .notice-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+      .data-table th {
+        width: 110px;
+      }
+      .btn {
+        min-height: 44px;
+      }
+    }
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 16px;
+      }
+      .page-title {
+        font-size: 24px;
+      }
+      .card {
+        padding: 18px;
+      }
+      .data-table th,
+      .data-table td {
+        display: block;
+        width: 100%;
+        padding: 8px 10px;
+      }
+      .data-table th {
+        border-bottom: none;
+        padding-bottom: 2px;
+      }
     }
     @media print {
-      body { background: #fff; padding: 0; }
-      .card { box-shadow: none; border-color: #d1d5db; }
-      .actions, .map-links { display: none; }
+      body {
+        background: #FFFFFF;
+      }
+      .action-row,
+      .map-links,
+      .toast,
+      footer {
+        display: none;
+      }
+      .card,
+      .metric-card,
+      .photo-figure {
+        box-shadow: none;
+        break-inside: avoid;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <section class="card header">
-      <span class="badge">상황보고 · 화재완진(대응1단계 해제)</span>
-      <h1>충남 예산군 고덕면 오추리 872-1 공장 폭발·화재</h1>
-      <p class="meta">기준일시: 2026.12.29. 11:41 완진 보고 기준 | 대상(확인 중): 씨에스아이엠 | 톨루엔 드럼통 소분작업 중 폭발</p>
+  <a href="#main-content" class="skip-link">본문으로 건너뛰기</a>
 
-      <figure class="photo-box">
+  <header class="page-header">
+    <div class="container">
+      <div class="header-meta-row">
+        <span class="status-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          화재완진 (대응1단계 해제)
+        </span>
+        <span class="header-timestamp">기준일시: 2026.12.29. 11:41 완진 보고 기준</span>
+      </div>
+      <div class="page-title">충남 예산군 고덕면 오추리 872-1 공장 폭발·화재</div>
+      <p class="page-subtitle">대상(확인 중): 씨에스아이엠 | 톨루엔 드럼통 소분작업 중 폭발 추정</p>
+      <div class="action-row">
+        <button type="button" class="btn btn-primary" onclick="window.print()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          인쇄 및 PDF 저장
+        </button>
+        <button type="button" class="btn btn-tertiary" onclick="copySummary()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          요약 문구 복사
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <!-- 핵심 지표 -->
+      <section aria-label="핵심 상황 지표">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-label">발생 / 완진 시각</div>
+            <div class="metric-value is-success">10:46 - 11:41</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">인명피해</div>
+            <div class="metric-value is-danger">사망 1 · 화상 2</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">동원 인력 / 장비</div>
+            <div class="metric-value">41명 / 25대</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">대응 단계</div>
+            <div class="metric-value is-success">1단계 해제</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 현장 사진 -->
+      <figure class="photo-figure">
         <img src="https://img1.newsis.com/2026/12/29/NISI20261229_0002334771_web.jpg?rnd=20261229114549" alt="충남 예산군 고덕면 화학물질 제조 공장 화재 현장 전경 및 연기 발생 모습" />
-        <figcaption class="photo-caption">현장 사진 출처: 뉴시스 (<code>NISI20261229_0002334771_web.jpg</code>)</figcaption>
+        <figcaption class="photo-caption">
+          <span>현장 사진: 뉴시스 보도 이미지 (NISI20261229_0002334771_web.jpg)</span>
+          <span>2026.12.29.</span>
+        </figcaption>
       </figure>
 
-      <div class="grid">
-        <div class="stat">
-          <div class="label">발생 / 완진 시각</div>
-          <div class="value done">10:46 → 11:41 완진</div>
-        </div>
-        <div class="stat">
-          <div class="label">인명피해</div>
-          <div class="value danger">사망(소사) 1 · 전신화상 2</div>
-        </div>
-        <div class="stat">
-          <div class="label">동원인력 / 장비</div>
-          <div class="value">41명 / 25대</div>
-        </div>
-        <div class="stat">
-          <div class="label">대응단계</div>
-          <div class="value done">대응 1단계 해제</div>
-        </div>
-      </div>
+      <!-- 발생 개요 및 대응 현황 -->
+      <section class="card card-elevated" aria-labelledby="overview-heading">
+        <h2 id="overview-heading">발생 개요 및 대응 현황</h2>
+        <table class="data-table">
+          <tbody>
+            <tr>
+              <th scope="row">발생일시</th>
+              <td>2026.12.29. 10:46경</td>
+            </tr>
+            <tr>
+              <th scope="row">완진·해제</th>
+              <td><strong>2026.12.29. 11:41 화재완진 보고 (대응 1단계 해제)</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">발생장소</th>
+              <td>
+                충청남도 예산군 고덕면 오추리 872-1 (화학물질 제조 공장)
+                <div class="map-links">
+                  <a class="btn btn-tertiary btn-map" href="https://map.naver.com/p/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a>
+                  <a class="btn btn-tertiary btn-map" href="https://map.kakao.com/link/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">카카오맵 보기</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">업체명</th>
+              <td>씨에스아이엠 (공식 상호·지번 일치 여부 확인 필요)</td>
+            </tr>
+            <tr>
+              <th scope="row">작업·폭발 경위</th>
+              <td>톨루엔 드럼통 소분작업 중 폭발 추정 (상세 발화·폭발 원인 조사 중)</td>
+            </tr>
+            <tr>
+              <th scope="row">인명피해 및 이송</th>
+              <td>
+                <ul class="injury-list">
+                  <li>
+                    <span class="badge-danger">사망(소사)</span>
+                    <span>1명</span>
+                  </li>
+                  <li>
+                    <span class="badge-danger">전신화상</span>
+                    <span>47세 남성 1명 (대전화병원 이송 중)</span>
+                  </li>
+                  <li>
+                    <span class="badge-danger">전신화상</span>
+                    <span>56세 남성 1명 (베스티안 이송 중)</span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">동원현황</th>
+              <td>인원 41명, 소방차 25대 투입</td>
+            </tr>
+            <tr>
+              <th scope="row">피해·조사</th>
+              <td>정확한 화재·폭발 원인 및 재산피해 규모 조사 중</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-      <div class="actions">
-        <button class="btn btn-primary" type="button" onclick="window.print()">인쇄 / PDF 저장</button>
-        <button class="btn" type="button" onclick="copySummary()">요약 문구 복사</button>
-      </div>
-    </section>
+      <!-- 참고 보도 출처 -->
+      <section class="card" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">참고 보도 출처</h2>
+        <ul class="notice-list">
+          <li>
+            <div class="notice-item-main">
+              <span class="badge-primary">보도</span>
+              <a class="notice-link" href="https://ichannela.com/news/detail/000000566577.do" target="_blank" rel="noopener noreferrer">채널A 뉴스 — [속보]예산 화학공장 폭발·화재…1명 연락 두절·2명 부상</a>
+            </div>
+            <span class="notice-date">2026.12.29. 11:30</span>
+          </li>
+          <li>
+            <div class="notice-item-main">
+              <span class="badge-primary">보도</span>
+              <a class="notice-link" href="https://www.news1.kr/local/daejeon-chungnam/6401471" target="_blank" rel="noopener noreferrer">뉴스1 — 예산 화학공장서 폭발·화재…2명 화상·1명 연락두절(2보)</a>
+            </div>
+            <span class="notice-date">2026.12.29. 11:18</span>
+          </li>
+          <li>
+            <div class="notice-item-main">
+              <span class="badge-primary">링크</span>
+              <a class="notice-link" href="https://www.nocutnews.co.kr/news/6628372?utm_source=naver&utm_medium=article&utm_campaign=20261229112614" target="_blank" rel="noopener noreferrer">노컷뉴스 — 관련 보도 원문 링크 (접근 제한으로 본문 미확인)</a>
+            </div>
+            <span class="notice-date">2026.12.29.</span>
+          </li>
+        </ul>
+        <div class="infobox" role="note">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 16v-4"></path>
+            <path d="M12 8h.01"></path>
+          </svg>
+          <div>본 보고서는 언론 보도와 현장 확인 사항을 바탕으로 정리되었습니다. 초기 보도 내용(연락 두절 1명)은 11:41 화재완진 보고 및 현행 확인 기준(사망 1명, 전신화상 2명 이송 중)으로 갱신되었습니다.</div>
+        </div>
+      </section>
+    </div>
+  </main>
 
-    <section class="card">
-      <h2>발생 개요 및 대응 현황</h2>
-      <table>
-        <tbody>
-          <tr>
-            <th>발생일시</th>
-            <td>2026.12.29. 10:46경</td>
-          </tr>
-          <tr>
-            <th>완진·해제</th>
-            <td><strong>2026.12.29. 11:41 화재완진 보고 (대응 1단계 해제)</strong></td>
-          </tr>
-          <tr>
-            <th>발생장소</th>
-            <td>
-              충청남도 예산군 고덕면 오추리 872-1 (화학물질 제조 공장)
-              <div class="map-links">
-                <a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a>
-                <a class="btn" href="https://map.kakao.com/link/search/%EC%B6%A9%EB%82%A8%20%EC%98%88%EC%82%B0%EA%B5%B0%20%EA%B3%A0%EB%8D%95%EB%A9%B4%20%EC%98%A4%EC%B6%94%EB%A6%AC%20872-1" target="_blank" rel="noopener noreferrer">카카오맵 보기</a>
-              </div>
-            </td>
-          </tr>
-          <tr>
-            <th>업체명</th>
-            <td>씨에스아이엠 (공식 상호·지번 일치 여부 확인 필요)</td>
-          </tr>
-          <tr>
-            <th>작업·폭발경위</th>
-            <td>톨루엔 드럼통 소분작업 중 폭발 추정 (상세 발화·폭발 메커니즘 조사 중)</td>
-          </tr>
-          <tr>
-            <th>인명피해 및<br>이송현황</th>
-            <td>
-              <ul class="injury-list">
-                <li><strong>사망(소사) 1명</strong></li>
-                <li><strong>전신화상 1명:</strong> 47세 남성 (대전화병원 이송 중)</li>
-                <li><strong>전신화상 1명:</strong> 56세 남성 (베스티안 이송 중)</li>
-              </ul>
-            </td>
-          </tr>
-          <tr>
-            <th>동원현황</th>
-            <td>인원 41명, 소방차 25대 투입</td>
-          </tr>
-          <tr>
-            <th>원인·피해</th>
-            <td>정확한 화재·폭발 원인 및 재산피해 규모 조사 중</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+  <footer>
+    <div class="container footer-inner">
+      <span>화재 상황보고 요약 페이지</span>
+      <span class="footer-muted">최종 업데이트: 2026.12.29. 11:41 기준</span>
+    </div>
+  </footer>
 
-    <section class="card">
-      <h2>참고 보도 출처</h2>
-      <ul class="source-list">
-        <li>
-          <a href="https://ichannela.com/news/detail/000000566577.do" target="_blank" rel="noopener noreferrer">채널A 뉴스 — [속보]예산 화학공장 폭발·화재…1명 연락 두절·2명 부상</a>
-          <div class="meta">2026.12.29. 11:30 보도 (초기 보도, 현행 확인사항 반영 완료)</div>
-        </li>
-        <li>
-          <a href="https://www.news1.kr/local/daejeon-chungnam/6401471" target="_blank" rel="noopener noreferrer">뉴스1 — 예산 화학공장서 폭발·화재…2명 화상·1명 연락두절(2보)</a>
-          <div class="meta">2026.12.29. 11:18 보도 (초기 보도, 현행 확인사항 반영 완료)</div>
-        </li>
-        <li>
-          <a href="https://www.nocutnews.co.kr/news/6628372?utm_source=naver&utm_medium=article&utm_campaign=20261229112614" target="_blank" rel="noopener noreferrer">노컷뉴스 — 관련 보도 원문 링크</a>
-          <div class="meta">접근 제한으로 본문 미확인 (원문 링크만 수록)</div>
-        </li>
-      </ul>
-      <p class="note">※ 본 페이지는 현장 확인 사항 및 언론 보도를 바탕으로 정리되었으며, 11:41 화재완진(대응1단계 해제) 및 이송 현황이 최신 반영되었습니다.</p>
-    </section>
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span>요약 문구가 클립보드에 복사되었습니다.</span>
   </div>
 
   <script>
@@ -313,8 +724,16 @@
         "- 조치: 11:41 화재완진 보고 (대응 1단계 해제) / 인원 41명·차량 25대 투입"
       ].join("\n");
       navigator.clipboard.writeText(text)
-        .then(() => alert("요약 문구가 복사되었습니다."))
+        .then(() => showToast())
         .catch(() => alert("복사에 실패했습니다. 수동으로 복사해 주세요."));
+    }
+
+    function showToast() {
+      const toast = document.getElementById("toast");
+      toast.classList.add("is-visible");
+      setTimeout(() => {
+        toast.classList.remove("is-visible");
+      }, 2400);
     }
   </script>
 </body>
